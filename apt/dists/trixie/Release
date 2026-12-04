@@ -1,0 +1,24 @@
+Architectures: amd64 all
+Codename: trixie
+Components: main
+Date: Fri, 04 Dec 2026 20:59:37 +0000
+Description: Klevix packages for Debian trixie
+Label: Klevix
+Origin: Klevix
+Suite: trixie
+MD5Sum:
+ 106923933378b17da62c126309fd91c9             1497 Release
+ 05a7a49be4b225aa733437b1edb2dcc9            97210 main/binary-amd64/Packages
+ c60ea5a68a1469d02b2e46796d09c1bf            17872 main/binary-amd64/Packages.xz
+SHA1:
+ efd29cf0e09104a882655bc4d72778009b5eebd3             1497 Release
+ 0a20cff1a12ac9bf1678519f87363d7f6fb89f7f            97210 main/binary-amd64/Packages
+ 23416f0c30ea4f1fa525d6153a1383471dd6fb77            17872 main/binary-amd64/Packages.xz
+SHA256:
+ d65e193eb0ce283a6c2822577db827e138811fe4283496fd2d8ca869dee5734c             1497 Release
+ f3535c0e1280f2462d0625d304b374a3c5c33b897a4de85d30f26a9475d79c71            97210 main/binary-amd64/Packages
+ 2281f6c4f82bf182c86579674e146009dfd951b74da1e3a328356a388e0e4f55            17872 main/binary-amd64/Packages.xz
+SHA512:
+ 46e0499487c7923245e0a44865473621167bff82ad210dfb0fc227cbd0e60de184215de87bde06300ea29bc5557f8f3faa97dbb084b01661f11099c38bf3b6f5             1497 Release
+ 0fb13350022ae4b271667ab1ea44c8b6cf2193c20b6e58ffd651ca70fb014df46a10d843bdb6c60c85190eb9ef2d532d0d09ed072faccdc72eaa0cb2b8b8752e            97210 main/binary-amd64/Packages
+ 31b342bf587401963d8abcb5cabb27fa472523f5de287d98d6fff9057ad1887fed19e058ca5c62aa44cf0189d83c603a3b47d3e133b8e088eb700236c6d50398            17872 main/binary-amd64/Packages.xz

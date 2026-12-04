@@ -1,0 +1,1747 @@
+Package: grub-btrfs
+Architecture: all
+Version: 1.0~alpha1+26.12.73
+Priority: optional
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 81
+Depends: bash, btrfs-progs, gawk, grub-common
+Filename: pool/main/g/grub-btrfs/grub-btrfs_1.0~alpha1+26.12.73_all.deb
+Size: 24820
+MD5sum: 29311fc545674c5d88b372e46cc48ec1
+SHA1: 1cf96e59cb2ac69e549f07da2c3ab87a198ae6e2
+SHA256: 0c1d91b84cafd4eb2320c774efea0dfabe5285f254cf04689e15220dd28ba3ca
+SHA512: 64d6b2ec89ce4f3f316edc45375bf23d97cfd21bcbf16d2d6f072fb62a8c6bc7a126cb1ca17a3cb4af94631e5bbcaba017c2e2f24e32f77236242cb2624f067c
+Homepage: https://github.com/Antynea/grub-btrfs
+Description: Boot Btrfs snapshots from the GRUB menu
+ Adds a submenu to GRUB with an entry for every snapper snapshot of the
+ system, so an earlier state can be started from the boot menu.
+ .
+ Upstream grub-btrfs by Antynea and contributors (GPL-3.0), packaged for
+ Klevix without the grub-btrfsd daemon: Klevix refreshes the menu after
+ every snapshot instead.
+
+Package: grub-btrfs
+Architecture: all
+Version: 1.0~alpha1+26.12.74
+Priority: optional
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 81
+Depends: bash, btrfs-progs, gawk, grub-common
+Filename: pool/main/g/grub-btrfs/grub-btrfs_1.0~alpha1+26.12.74_all.deb
+Size: 24808
+MD5sum: a306820ef5245f620ff3ba0c0ab9d112
+SHA1: 89bdfea74a70730aa58e11e01c37ea174eb6d04b
+SHA256: 2e521372b0d43bd31fae8a6d48d0d14d8f6dca3dd936d8749814a1647c450895
+SHA512: e5f756189791f738e9dd0e84be701c77e01dce278d9b7029adbee6485b26708f819b1dc498f044c8723fc0419a1656d9000a605dc3da035f21d7cfff17aeafc4
+Homepage: https://github.com/Antynea/grub-btrfs
+Description: Boot Btrfs snapshots from the GRUB menu
+ Adds a submenu to GRUB with an entry for every snapper snapshot of the
+ system, so an earlier state can be started from the boot menu.
+ .
+ Upstream grub-btrfs by Antynea and contributors (GPL-3.0), packaged for
+ Klevix without the grub-btrfsd daemon: Klevix refreshes the menu after
+ every snapshot instead.
+
+Package: grub-btrfs
+Architecture: all
+Version: 1.0~alpha1+26.12.88
+Priority: optional
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 81
+Depends: bash, btrfs-progs, gawk, grub-common
+Filename: pool/main/g/grub-btrfs/grub-btrfs_1.0~alpha1+26.12.88_all.deb
+Size: 24808
+MD5sum: 72734f231027c0298e0e72a081cdd49a
+SHA1: f4c2f01b643badf1832ab1b327386bc2e84595b7
+SHA256: 2d192b3b62bdd94da407bfcba70e72084fc912cd1f7f7515b7841843a729b667
+SHA512: 9ea890cb180830aa4ab4fdf0cb6ffd0027b3bb0eab388d1639ddcfb5f14d867b8421f50e28ee0dd0a8d7d0df71c956284b83c923d046517c2f932b267a78cdc3
+Homepage: https://github.com/Antynea/grub-btrfs
+Description: Boot Btrfs snapshots from the GRUB menu
+ Adds a submenu to GRUB with an entry for every snapper snapshot of the
+ system, so an earlier state can be started from the boot menu.
+ .
+ Upstream grub-btrfs by Antynea and contributors (GPL-3.0), packaged for
+ Klevix without the grub-btrfsd daemon: Klevix refreshes the menu after
+ every snapshot instead.
+
+Package: grub-btrfs
+Architecture: all
+Version: 1.0~alpha1+26.12.93
+Priority: optional
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 81
+Depends: bash, btrfs-progs, gawk, grub-common
+Filename: pool/main/g/grub-btrfs/grub-btrfs_1.0~alpha1+26.12.93_all.deb
+Size: 24828
+MD5sum: f6e3b9c0628ef47c3d16b53782334293
+SHA1: 8af09b441eb101f768cc24179c1be1aefc979236
+SHA256: 35e10a9100bd00ad6043f9c079e61f1d0c8704c9103f49e70205cd8b502bbe4c
+SHA512: ea842bf1cd14dbebb247ce427f7611c485d6219cdc92a6174eb2c3cbdf8341106543ee4ff749a8cb631ba3205f2c9d6a6a39b7cea81b3ee45933b2090bd6c341
+Homepage: https://github.com/Antynea/grub-btrfs
+Description: Boot Btrfs snapshots from the GRUB menu
+ Adds a submenu to GRUB with an entry for every snapper snapshot of the
+ system, so an earlier state can be started from the boot menu.
+ .
+ Upstream grub-btrfs by Antynea and contributors (GPL-3.0), packaged for
+ Klevix without the grub-btrfsd daemon: Klevix refreshes the menu after
+ every snapshot instead.
+
+Package: grub-btrfs
+Architecture: all
+Version: 1.0~alpha1+26.12.97
+Priority: optional
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 81
+Depends: bash, btrfs-progs, gawk, grub-common
+Filename: pool/main/g/grub-btrfs/grub-btrfs_1.0~alpha1+26.12.97_all.deb
+Size: 24824
+MD5sum: dcb08918240d3f85c243ca757c1603f4
+SHA1: 928ef814d7a1cc5a191932a71e7f937d72b30f70
+SHA256: 4d49f3ae96ee82b8b1aa62eb08a82296026818eb11b3d44890bd65b29162cdc3
+SHA512: 2e1da87d58b9d4b3a2946522f0fbc7724b4bb2729f380df5500e4085c38456f2c8828a48bef5b3badcb76f46f5dc6cbf22f95e29170a92d432739a6fa391aa94
+Homepage: https://github.com/Antynea/grub-btrfs
+Description: Boot Btrfs snapshots from the GRUB menu
+ Adds a submenu to GRUB with an entry for every snapper snapshot of the
+ system, so an earlier state can be started from the boot menu.
+ .
+ Upstream grub-btrfs by Antynea and contributors (GPL-3.0), packaged for
+ Klevix without the grub-btrfsd daemon: Klevix refreshes the menu after
+ every snapshot instead.
+
+Package: klevix-apps-runtime
+Architecture: all
+Version: 1.0~alpha1+26.12.73
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 8
+Depends: klevix-cli, pkexec, dbus-bin, fonts-inter, qt6-svg-plugins, qt6-wayland, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qml6-module-qtqml-models, qml6-module-qtquick-dialogs, qml6-module-qtcore
+Filename: pool/main/k/klevix-apps/klevix-apps-runtime_1.0~alpha1+26.12.73_all.deb
+Size: 1772
+MD5sum: a479d6f09505135a9800d0fa3d69a864
+SHA1: 98e6ae04049743088e073666b71c91d09789949a
+SHA256: 02d7603de0169eb79230ecaeeb8cfceca5087214d14e71eeb0ea27ec9caa4426
+SHA512: 09ccfb8090fbf9bdb6e85058721408b107990b165846d1ff77b9265ee34acb5885a5b91c0243d8fb6ff5dcc7790db20fd3b84c7e38e471c58800524673bfd978
+Homepage: https://klevix.klembyte.com
+Description: Shared run-time pieces of the Klevix apps
+ The Qt Quick modules, plugins and tools that Klevix Center, Settings and
+ Welcome need at run time (the shared Klevix design system is built into
+ each app).
+
+Package: klevix-apps-runtime
+Architecture: all
+Version: 1.0~alpha1+26.12.74
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 8
+Depends: klevix-cli, pkexec, dbus-bin, fonts-inter, qt6-svg-plugins, qt6-wayland, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qml6-module-qtqml-models, qml6-module-qtquick-dialogs, qml6-module-qtcore
+Filename: pool/main/k/klevix-apps/klevix-apps-runtime_1.0~alpha1+26.12.74_all.deb
+Size: 1772
+MD5sum: c8a6fb5a1c21e7f0ee0987ac4ee93c20
+SHA1: d679a4e3a0fab13e60b1abd152650fb128cc020b
+SHA256: 4db24151b1c2639a0d4a6875ea6b5590d2d74acad11c43129090d52c59de239f
+SHA512: 4c5fcec93fe1ab139f5e58eb56e84c2a6f9da01cf4672f4625d98a2545f707aa714125eb336aa5ecf48784201ea3b5af887dae5849cac0449170a0b8893b5e8a
+Homepage: https://klevix.klembyte.com
+Description: Shared run-time pieces of the Klevix apps
+ The Qt Quick modules, plugins and tools that Klevix Center, Settings and
+ Welcome need at run time (the shared Klevix design system is built into
+ each app).
+
+Package: klevix-apps-runtime
+Architecture: all
+Version: 1.0~alpha1+26.12.88
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 8
+Depends: klevix-cli, pkexec, dbus-bin, fonts-inter, qt6-svg-plugins, qt6-wayland, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qml6-module-qtqml-models, qml6-module-qtquick-dialogs, qml6-module-qtcore
+Filename: pool/main/k/klevix-apps/klevix-apps-runtime_1.0~alpha1+26.12.88_all.deb
+Size: 1772
+MD5sum: 9bf690a375f020197124e41e8c56f088
+SHA1: d1c7209316d97dbb0796d6cccaf54aa8a25b135c
+SHA256: c32db66134ced8d1aede076262855ff51cb0183b8e8f85f4e9dbf5308814e928
+SHA512: 0657ca39d857d7dabb396d43406f4cc074f12a8291c7c6cdf4e62a3f6582b653d7ac6477aeac98beda7849972ea516a185a8046eb9484571ec66f648a0d100f8
+Homepage: https://klevix.klembyte.com
+Description: Shared run-time pieces of the Klevix apps
+ The Qt Quick modules, plugins and tools that Klevix Center, Settings and
+ Welcome need at run time (the shared Klevix design system is built into
+ each app).
+
+Package: klevix-apps-runtime
+Architecture: all
+Version: 1.0~alpha1+26.12.93
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 8
+Depends: klevix-cli, pkexec, dbus-bin, fonts-inter, qt6-svg-plugins, qt6-wayland, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qml6-module-qtqml-models, qml6-module-qtquick-dialogs, qml6-module-qtcore
+Filename: pool/main/k/klevix-apps/klevix-apps-runtime_1.0~alpha1+26.12.93_all.deb
+Size: 1776
+MD5sum: 73de466cc279ed27bf5408d7d3cbca5c
+SHA1: 4f4b5f6dd6c0d8e2b827f24d7ae1681f321e8cb1
+SHA256: 16e8416fcce8924ee36bf65d4f4ef7f2893bef2a3a0bd36b113f1ed4052a7d9f
+SHA512: b34893c395d395fc73b9a48a2787ec5abc7b64333238d0f25a3fa770c3c81ceee7359e0486eaad787f74977a0f1a729cfc949c0fbeb9488bdc2f9cd4286a58f6
+Homepage: https://klevix.klembyte.com
+Description: Shared run-time pieces of the Klevix apps
+ The Qt Quick modules, plugins and tools that Klevix Center, Settings and
+ Welcome need at run time (the shared Klevix design system is built into
+ each app).
+
+Package: klevix-apps-runtime
+Architecture: all
+Version: 1.0~alpha1+26.12.97
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 8
+Depends: klevix-cli, pkexec, dbus-bin, fonts-inter, qt6-svg-plugins, qt6-wayland, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qml6-module-qtqml-models, qml6-module-qtquick-dialogs, qml6-module-qtcore
+Filename: pool/main/k/klevix-apps/klevix-apps-runtime_1.0~alpha1+26.12.97_all.deb
+Size: 1776
+MD5sum: fbb0915f0ca7b353b8f6e25b068d57c0
+SHA1: eb6988f5da54ca36713fd09f897adce09350b061
+SHA256: bc7eda46ab162d829a3b703d75ecec11af6e46d7c5159fef75830a6319c4209c
+SHA512: 314d706d5229abc37627959fc95726a1b5289fbd8b9c98140fbfb15fb78d4d2c87893bc1bc21316d800ab612e324082a1fdec94482c73aaef42f2d0d7a6acbe3
+Homepage: https://klevix.klembyte.com
+Description: Shared run-time pieces of the Klevix apps
+ The Qt Quick modules, plugins and tools that Klevix Center, Settings and
+ Welcome need at run time (the shared Klevix design system is built into
+ each app).
+
+Package: klevix-center
+Architecture: amd64
+Version: 1.0~alpha1+26.12.73
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 1633
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), klevix-apps-runtime (= 1.0~alpha1+26.12.73), flatpak, qml6-module-org-kde-prison
+Filename: pool/main/k/klevix-apps/klevix-center_1.0~alpha1+26.12.73_amd64.deb
+Size: 362468
+MD5sum: 6b411094a4d4b01765828373cce7800a
+SHA1: d000d01e3c93ab173d9173bf96829a78e3caf01b
+SHA256: 6e65ef8f69d3219990ba46bc5bd9cd0e9de2f0c49478292aa08f956d9060dc3c
+SHA512: ba00816d52aff962f0635c7645d01155115a4a2a03c812734f3ffad0daa4d007b9045763f07257fd580ff8bea340b1caa0d81dc8d5305c652dd90ebad030dd3a
+Homepage: https://klevix.klembyte.com
+Description: Klevix Center: apps, updates, performance and snapshots
+ The Klevix hub: the store (Klevix store apps, checked against the hash the
+ Klevix website pinned, and Flathub), your apps, updates with a snapshot
+ first, live performance and a task manager (Ctrl+Shift+Esc), snapshots, and
+ the optional Klevix account.
+
+Package: klevix-center
+Architecture: amd64
+Version: 1.0~alpha1+26.12.74
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 1633
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), klevix-apps-runtime (= 1.0~alpha1+26.12.74), flatpak, qml6-module-org-kde-prison
+Filename: pool/main/k/klevix-apps/klevix-center_1.0~alpha1+26.12.74_amd64.deb
+Size: 362436
+MD5sum: fc56fcf3a11240955e7b274df1de7916
+SHA1: 2654c13e7c7a4674dcc9e35ef85113260f52d2e9
+SHA256: 9a204c0f127137b3f84d543aade009578daaf188590028a50e4b2d16dca3b52b
+SHA512: f423783e205b313350a2b7de6e18b269926bb08aa0abdd3b4088ed6c0548e5d73c20837fb08bbbb86326c6b9b82252e4dae65d7848ada8e97a27f47135e1ff20
+Homepage: https://klevix.klembyte.com
+Description: Klevix Center: apps, updates, performance and snapshots
+ The Klevix hub: the store (Klevix store apps, checked against the hash the
+ Klevix website pinned, and Flathub), your apps, updates with a snapshot
+ first, live performance and a task manager (Ctrl+Shift+Esc), snapshots, and
+ the optional Klevix account.
+
+Package: klevix-center
+Architecture: amd64
+Version: 1.0~alpha1+26.12.88
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 1625
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), klevix-apps-runtime (= 1.0~alpha1+26.12.88), flatpak, qml6-module-org-kde-prison
+Filename: pool/main/k/klevix-apps/klevix-center_1.0~alpha1+26.12.88_amd64.deb
+Size: 360124
+MD5sum: 20151b0a382a986f803ae2a96b0af535
+SHA1: 8c5cdb23232a357eabeacacaf2d07b6ddc03c28b
+SHA256: c278a635e2d4c1ee8c702e756f2972017c1e342666a38b64000275ab2675e2c2
+SHA512: b95709f2f4ad8d0dfd72efadde154da151a565c473308d3fedee45c07e583597ebd9203ff9a7837bd68966a429c1673268f04e0f9c4404905fa49ca4f951ecdd
+Homepage: https://klevix.klembyte.com
+Description: Klevix Center: apps, updates, performance and snapshots
+ The Klevix hub: the store (Klevix store apps, checked against the hash the
+ Klevix website pinned, and Flathub), your apps, updates with a snapshot
+ first, live performance and a task manager (Ctrl+Shift+Esc), snapshots, and
+ the optional Klevix account.
+
+Package: klevix-center
+Architecture: amd64
+Version: 1.0~alpha1+26.12.93
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 1625
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), klevix-apps-runtime (= 1.0~alpha1+26.12.93), flatpak, qml6-module-org-kde-prison
+Filename: pool/main/k/klevix-apps/klevix-center_1.0~alpha1+26.12.93_amd64.deb
+Size: 360208
+MD5sum: e136859ad322e9f5e898bb592e0e9df2
+SHA1: 415eb885842629729896c9e16d633972b4bbdb09
+SHA256: 2b20a920c1f7416899b852e8730c0202da13aa44ab16ab0396754008ced47e28
+SHA512: 6ad450a0acdb5f47358f718b5f3806c05cccf13e97f98f871df8c25c7177d264b2208604713ca22d1c8d694581a91f5d08cfa2f452c5cd293bdca0d1760ae999
+Homepage: https://klevix.klembyte.com
+Description: Klevix Center: apps, updates, performance and snapshots
+ The Klevix hub: the store (Klevix store apps, checked against the hash the
+ Klevix website pinned, and Flathub), your apps, updates with a snapshot
+ first, live performance and a task manager (Ctrl+Shift+Esc), snapshots, and
+ the optional Klevix account.
+
+Package: klevix-center
+Architecture: amd64
+Version: 1.0~alpha1+26.12.97
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 1625
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), klevix-apps-runtime (= 1.0~alpha1+26.12.97), flatpak, qml6-module-org-kde-prison
+Filename: pool/main/k/klevix-apps/klevix-center_1.0~alpha1+26.12.97_amd64.deb
+Size: 360020
+MD5sum: 03c130cccc59f5f697167d1593ed5ab6
+SHA1: d313c432d04b542140219ae64242abf48fc09304
+SHA256: 8217a1d378649e36363884d81f02ddfed5a39eb190eb32636965ba92bb9ec2c9
+SHA512: c7842ef38f3b89a23e4caee0c1227bf1e5e1c2f8752f69f14afad534a45185a28a7a5f5b6338b9a6ab0d998b51af0794b57fcf4954efd8ed76be00878a1f86e1
+Homepage: https://klevix.klembyte.com
+Description: Klevix Center: apps, updates, performance and snapshots
+ The Klevix hub: the store (Klevix store apps, checked against the hash the
+ Klevix website pinned, and Flathub), your apps, updates with a snapshot
+ first, live performance and a task manager (Ctrl+Shift+Esc), snapshots, and
+ the optional Klevix account.
+
+Package: klevix-explorer
+Architecture: amd64
+Version: 1.0~alpha1+26.12.73
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 2288
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 11), klevix-apps-runtime (= 1.0~alpha1+26.12.73)
+Recommends: udisks2
+Filename: pool/main/k/klevix-apps/klevix-explorer_1.0~alpha1+26.12.73_amd64.deb
+Size: 521964
+MD5sum: 8497175317d6aa2aaedb442288c016c7
+SHA1: 1072c95c1ce362df13086f719b7d3b351b00ea9f
+SHA256: fcfc24205b1dafeb490896333fabe5db39e971e97169be06ef654f2191ee9747
+SHA512: 983bf06638637a65d70f7629c9af71a380ae47b4cf6880cfe6d4c6d7867dc8d5ac5fceb4c8378dd674a861518fcf19955a2db58276e2c0c2f2471ea94c1201f3
+Homepage: https://klevix.klembyte.com
+Description: Klevix Explorer: files and folders
+ The Klevix file manager: places and drives in the sidebar, tabs, grid and
+ list views with image thumbnails, instant search, copy and move with
+ progress, the trash, Quick Look on Space, and drag and drop. Folders open
+ here by default; Dolphin stays available for expert use.
+
+Package: klevix-explorer
+Architecture: amd64
+Version: 1.0~alpha1+26.12.74
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 2288
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 11), klevix-apps-runtime (= 1.0~alpha1+26.12.74)
+Recommends: udisks2
+Filename: pool/main/k/klevix-apps/klevix-explorer_1.0~alpha1+26.12.74_amd64.deb
+Size: 521664
+MD5sum: e487e4a93f44438445f3ff152ebd25e7
+SHA1: e9ebb844a236877e624110e2a100f40cc9e66d58
+SHA256: f1fa950cc597896863766d7d11022d1bf6bdfd66421e3d0cba1bf3834880eadb
+SHA512: 21122e4e0c3d11f4d44cad8249473f8de6becbd318458611f0a49f9211d92111cd69252fd77ab3604e78c43251b1610db2fe5a043cb297ecc5e1666635138694
+Homepage: https://klevix.klembyte.com
+Description: Klevix Explorer: files and folders
+ The Klevix file manager: places and drives in the sidebar, tabs, grid and
+ list views with image thumbnails, instant search, copy and move with
+ progress, the trash, Quick Look on Space, and drag and drop. Folders open
+ here by default; Dolphin stays available for expert use.
+
+Package: klevix-explorer
+Architecture: amd64
+Version: 1.0~alpha1+26.12.88
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 2275
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 11), klevix-apps-runtime (= 1.0~alpha1+26.12.88)
+Recommends: udisks2
+Filename: pool/main/k/klevix-apps/klevix-explorer_1.0~alpha1+26.12.88_amd64.deb
+Size: 518972
+MD5sum: 75318b4cb73be49cd26e3f0170c3c7dc
+SHA1: 36d0cb8e841ce6b29013da8863308f7a1a775667
+SHA256: 7c6a8924160cca04d92f61d198a95fb55df40f85ec264d5e2c74d7356f5b8205
+SHA512: 189c34411f7c374fdecd3ef6ba3ec276e5dd1d5c4c42ae6763cc1b8999a4902c55fb97f600e4254df7451e7bfa7635c7f1527b540228d44f6ded9ea9e046323e
+Homepage: https://klevix.klembyte.com
+Description: Klevix Explorer: files and folders
+ The Klevix file manager: places and drives in the sidebar, tabs, grid and
+ list views with image thumbnails, instant search, copy and move with
+ progress, the trash, Quick Look on Space, and drag and drop. Folders open
+ here by default; Dolphin stays available for expert use.
+
+Package: klevix-explorer
+Architecture: amd64
+Version: 1.0~alpha1+26.12.93
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 2275
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 11), klevix-apps-runtime (= 1.0~alpha1+26.12.93)
+Recommends: udisks2
+Filename: pool/main/k/klevix-apps/klevix-explorer_1.0~alpha1+26.12.93_amd64.deb
+Size: 519132
+MD5sum: e11cae02266a5c6cb7195877074d005f
+SHA1: 8d28d2d61c17f8b072d113cf5996a96504b10598
+SHA256: 219a7d8065751dae18ee1b1a01b3dc0f87288ff9a7095ec04263460a870a0d93
+SHA512: ec56a9c92db1122c3a65f813bdc7dd5c22cad255c90c059f7ca7861f8e4dd0841f6fcf536e46b713407ea8d17429a3a88e1c63ad94bf68a651773150985e0289
+Homepage: https://klevix.klembyte.com
+Description: Klevix Explorer: files and folders
+ The Klevix file manager: places and drives in the sidebar, tabs, grid and
+ list views with image thumbnails, instant search, copy and move with
+ progress, the trash, Quick Look on Space, and drag and drop. Folders open
+ here by default; Dolphin stays available for expert use.
+
+Package: klevix-explorer
+Architecture: amd64
+Version: 1.0~alpha1+26.12.97
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 2275
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 11), klevix-apps-runtime (= 1.0~alpha1+26.12.97)
+Recommends: udisks2
+Filename: pool/main/k/klevix-apps/klevix-explorer_1.0~alpha1+26.12.97_amd64.deb
+Size: 519116
+MD5sum: 5915e9fbf813dd50e05c26237efdfd1a
+SHA1: 340a0d0ea5895d7805ca19019b2e566d33a64eca
+SHA256: a43fbc39f2290a1db35d155c9390d804d701d8e61114e5d5c052f8d6229f3301
+SHA512: d70c6f7f0bed127424baca770a0199bfc49a0da95f321b4e3a41f6a61bec597daa74c6b710a8fe129a92210c587987a233cbfc7f36b060b94ca6638691b8ddd2
+Homepage: https://klevix.klembyte.com
+Description: Klevix Explorer: files and folders
+ The Klevix file manager: places and drives in the sidebar, tabs, grid and
+ list views with image thumbnails, instant search, copy and move with
+ progress, the trash, Quick Look on Space, and drag and drop. Folders open
+ here by default; Dolphin stays available for expert use.
+
+Package: klevix-settings
+Architecture: amd64
+Version: 1.0~alpha1+26.12.73
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 1685
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.8.2), klevix-apps-runtime (= 1.0~alpha1+26.12.73)
+Filename: pool/main/k/klevix-apps/klevix-settings_1.0~alpha1+26.12.73_amd64.deb
+Size: 364164
+MD5sum: 52e730dd0887d4ae72053523ff1a5f02
+SHA1: 8adaa802b02452bec044f6560347371faa7b59c1
+SHA256: e00643a76686f7aaa7fb1c65150446028aa06b52ddbfdbd458483edaedca9305
+SHA512: 3bf145dd28431cab214fe16d46cdf5524600f20352f013b73bee9c353bb83026b8363908ff1f540dee22b2c8be9e09584d5b11b675e0016e74f999f9d23e4d35
+Homepage: https://klevix.klembyte.com
+Description: Klevix Settings
+ Settings for Klevix in plain language: appearance and lite mode, network
+ and firewall, remote desktop, power, apps, accounts, privacy, updates and
+ about. KDE System Settings stays available for expert options.
+
+Package: klevix-settings
+Architecture: amd64
+Version: 1.0~alpha1+26.12.74
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 1685
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.8.2), klevix-apps-runtime (= 1.0~alpha1+26.12.74)
+Filename: pool/main/k/klevix-apps/klevix-settings_1.0~alpha1+26.12.74_amd64.deb
+Size: 364256
+MD5sum: c8a8e76fd60ed3997a546d3069c65f82
+SHA1: 11258933c31fc84b10fbc02d4b97e2c3454c1110
+SHA256: b1e1d5dea8697ac01213ada947b12d5680d02715ace8bf74e6951c6b3f51cf9c
+SHA512: 599d075d7edc8ae34b6a80bca0be0b75bb9b151e12beddaf03d6cd5898a2f825fd0e0c81a7a3fa155a07f372eb580fd3201192ab799fb4ec5844e5291b5309bc
+Homepage: https://klevix.klembyte.com
+Description: Klevix Settings
+ Settings for Klevix in plain language: appearance and lite mode, network
+ and firewall, remote desktop, power, apps, accounts, privacy, updates and
+ about. KDE System Settings stays available for expert options.
+
+Package: klevix-settings
+Architecture: amd64
+Version: 1.0~alpha1+26.12.88
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 1673
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.8.2), klevix-apps-runtime (= 1.0~alpha1+26.12.88)
+Filename: pool/main/k/klevix-apps/klevix-settings_1.0~alpha1+26.12.88_amd64.deb
+Size: 360468
+MD5sum: d9f788ada4b4c231a8b198ff0e5b96fe
+SHA1: 4dd041ca7f526ddc9f239cdeb25e7cb9e77fa8d4
+SHA256: dceb7c2878f96f2ca72c5189cbdaa253a2f3d2a69684404252a68583da5eb15a
+SHA512: c84e9460c6c2eb8978ae024f1e7f14d91c1110ff3fa58acf6a2600f8f6b5659d8d5d27c6b91d62d7c432a42dfee00e5a655b07a481788960e810b055b6c2a42e
+Homepage: https://klevix.klembyte.com
+Description: Klevix Settings
+ Settings for Klevix in plain language: appearance and lite mode, network
+ and firewall, remote desktop, power, apps, accounts, privacy, updates and
+ about. KDE System Settings stays available for expert options.
+
+Package: klevix-settings
+Architecture: amd64
+Version: 1.0~alpha1+26.12.93
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 1673
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.8.2), klevix-apps-runtime (= 1.0~alpha1+26.12.93)
+Filename: pool/main/k/klevix-apps/klevix-settings_1.0~alpha1+26.12.93_amd64.deb
+Size: 360800
+MD5sum: e57b409fd2419887a75ef0b4b3ca5f82
+SHA1: 78e5d16cc94d11efad17760b57ad967c69a7eb3c
+SHA256: b235240c713b2c90ae6a4fadea40e342118a43563b8113bf07a506e4dda4e9e9
+SHA512: e4ab772988ddd6503073553749f5e1f59c4345f5f3b2f3ea751cdb73262ae62276d947e907ebe7eeeb5aa18c5e0bc56482b16bb299b0581caa47f8cdb1e13dbc
+Homepage: https://klevix.klembyte.com
+Description: Klevix Settings
+ Settings for Klevix in plain language: appearance and lite mode, network
+ and firewall, remote desktop, power, apps, accounts, privacy, updates and
+ about. KDE System Settings stays available for expert options.
+
+Package: klevix-settings
+Architecture: amd64
+Version: 1.0~alpha1+26.12.97
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 1677
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.8.2), klevix-apps-runtime (= 1.0~alpha1+26.12.97)
+Filename: pool/main/k/klevix-apps/klevix-settings_1.0~alpha1+26.12.97_amd64.deb
+Size: 361524
+MD5sum: 76c436802dc397fb93ac69e8386d514f
+SHA1: 507224cef5ad668d12d1b0521de0af63b91d9820
+SHA256: 563f252f892f00fd5d180d9837543481e2aeb8a94f6df58e1755d45a9d181dc5
+SHA512: 48e6b4275872fee473a2702473c1b35173ed1eade24254fbfe2cc16a37231247c5437b99971a5a639259935eb33234c422e3ab00ffcccf2b24fc10ff46b16ee7
+Homepage: https://klevix.klembyte.com
+Description: Klevix Settings
+ Settings for Klevix in plain language: appearance and lite mode, network
+ and firewall, remote desktop, power, apps, accounts, privacy, updates and
+ about. KDE System Settings stays available for expert options.
+
+Package: klevix-welcome
+Architecture: amd64
+Version: 1.0~alpha1+26.12.73
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 2050
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), klevix-apps-runtime (= 1.0~alpha1+26.12.73), flatpak, qml6-module-org-kde-prison
+Filename: pool/main/k/klevix-apps/klevix-welcome_1.0~alpha1+26.12.73_amd64.deb
+Size: 510228
+MD5sum: 135c8a08bb2ee7d96731ffd25deed0b9
+SHA1: fe7a9b3ddf228a902ce1b6b23e321087509fdde5
+SHA256: 4f6e834f2155e68d3796ee4fb5344ca9a97bd83cdf10befa7142a77c9e977da4
+SHA512: 32b412cee25df2d61888e9ef02edeb85513397fd2fdf2fe9d71c4011a0705ebc4a04115965e374aa877c54df5060d37f9c692af683d966b06b3104af85554a53
+Homepage: https://klevix.klembyte.com
+Description: Welcome to Klevix (first start)
+ Shown once at the first sign-in: dark or light and the accent colour,
+ popular apps, privacy choices (all off unless you turn them on), the
+ optional Klevix account and a short tour. Reopen it from the start menu.
+
+Package: klevix-welcome
+Architecture: amd64
+Version: 1.0~alpha1+26.12.74
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 2050
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), klevix-apps-runtime (= 1.0~alpha1+26.12.74), flatpak, qml6-module-org-kde-prison
+Filename: pool/main/k/klevix-apps/klevix-welcome_1.0~alpha1+26.12.74_amd64.deb
+Size: 510332
+MD5sum: 8beb0c3e9d3a7d39967ad99ddd9f23d8
+SHA1: 443388f7fc04cce8984c4a6b01923e1b80f6b1f9
+SHA256: 7a86af18db45aa7daefdf01e6ce77734069dd0f63cba19bb09f328c1f46a2112
+SHA512: 0b3c4482500ee11d2d904135d0b062a345f552e54992927fbcdea081f6c807d46dba7af4a9e88850f149e189ef659b6568dfc73c89ef71e4ea318a73ee3fb910
+Homepage: https://klevix.klembyte.com
+Description: Welcome to Klevix (first start)
+ Shown once at the first sign-in: dark or light and the accent colour,
+ popular apps, privacy choices (all off unless you turn them on), the
+ optional Klevix account and a short tour. Reopen it from the start menu.
+
+Package: klevix-welcome
+Architecture: amd64
+Version: 1.0~alpha1+26.12.88
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 2038
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), klevix-apps-runtime (= 1.0~alpha1+26.12.88), flatpak, qml6-module-org-kde-prison
+Filename: pool/main/k/klevix-apps/klevix-welcome_1.0~alpha1+26.12.88_amd64.deb
+Size: 507264
+MD5sum: 743cdf434aae1ad3a274e1ec7b0a6645
+SHA1: 614add658b2d6f1581ca6385bae72bcb663308fb
+SHA256: b51e3e2ef7143f4ff51dca7d78b8698c522d7fed55f0c8dfcd5dd4abb0c25f1e
+SHA512: 028e1ef936e96288b5a18626b6c371f5e420b5170fc1e995e747fef5da2b80eaa174dbd170a523ed0c10566c95776e06a2973dbd118eece7729b2bde532d0281
+Homepage: https://klevix.klembyte.com
+Description: Welcome to Klevix (first start)
+ Shown once at the first sign-in: dark or light and the accent colour,
+ popular apps, privacy choices (all off unless you turn them on), the
+ optional Klevix account and a short tour. Reopen it from the start menu.
+
+Package: klevix-welcome
+Architecture: amd64
+Version: 1.0~alpha1+26.12.93
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 2038
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), klevix-apps-runtime (= 1.0~alpha1+26.12.93), flatpak, qml6-module-org-kde-prison
+Filename: pool/main/k/klevix-apps/klevix-welcome_1.0~alpha1+26.12.93_amd64.deb
+Size: 507308
+MD5sum: f1108b6f27888655dd92a4edf9dd8643
+SHA1: 86ea7e6d9860a53f5f1471998c4a88910137ea49
+SHA256: 69d0642e084c67b7a45f1d9b7d4cb9aded60a6753c14bb58a8685910bf034cee
+SHA512: 168f442b677dd5c39a6dea78cca21b815403df436220502764d9a4abf97f3cb4e71c97949174b75dae2ac0806c2a5bf28c87122ce6f4b66f65d6af3a8f1dd163
+Homepage: https://klevix.klembyte.com
+Description: Welcome to Klevix (first start)
+ Shown once at the first sign-in: dark or light and the accent colour,
+ popular apps, privacy choices (all off unless you turn them on), the
+ optional Klevix account and a short tour. Reopen it from the start menu.
+
+Package: klevix-welcome
+Architecture: amd64
+Version: 1.0~alpha1+26.12.97
+Priority: optional
+Section: kde
+Source: klevix-apps
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 2038
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), klevix-apps-runtime (= 1.0~alpha1+26.12.97), flatpak, qml6-module-org-kde-prison
+Filename: pool/main/k/klevix-apps/klevix-welcome_1.0~alpha1+26.12.97_amd64.deb
+Size: 507084
+MD5sum: e4b830c390d1371ccf2858de39d6b43d
+SHA1: fb957a86c274029991520943236d96fbb540bc9f
+SHA256: 5981f4048bb55ab07779b13b9f3e463ad93f18aa9090d7dccfaa3b2a5f06d66f
+SHA512: 368e185bca10b59da97a70e49ec03f7174326e211be84ba18863626b28daef71a640c26c85a0426728b00694d4c48815c47b3e2428192ec8671fb298d1514a8b
+Homepage: https://klevix.klembyte.com
+Description: Welcome to Klevix (first start)
+ Shown once at the first sign-in: dark or light and the accent colour,
+ popular apps, privacy choices (all off unless you turn them on), the
+ optional Klevix account and a short tour. Reopen it from the start menu.
+
+Package: klevix-archive-keyring
+Architecture: all
+Version: 1.0~alpha1+26.12.73
+Priority: important
+Section: misc
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 10
+Filename: pool/main/k/klevix-archive-keyring/klevix-archive-keyring_1.0~alpha1+26.12.73_all.deb
+Size: 1740
+MD5sum: 826e55148fde23c3b422e2894fc9ca64
+SHA1: d0243d12bd29e4035f6a2995683c87c6a3f55360
+SHA256: 43344227dd6e29d7d151410525124231a3426cb9c08b3abce85c9f1a00ad86cc
+SHA512: 4b0039a511f891c053cc8bef2eba7086790135f4e985570e26cd6f51444945e1ba225510e750674122d4dae74e48c087e49d496cde22a2092c80c1e40a5d93bf
+Homepage: https://klevix.klembyte.com
+Description: OpenPGP key of the Klevix apt repository
+ The public key apt uses to verify packages from the Klevix repository.
+
+Package: klevix-archive-keyring
+Architecture: all
+Version: 1.0~alpha1+26.12.74
+Priority: important
+Section: misc
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 10
+Filename: pool/main/k/klevix-archive-keyring/klevix-archive-keyring_1.0~alpha1+26.12.74_all.deb
+Size: 1736
+MD5sum: db7617494425cde34674e11edea5985a
+SHA1: 519efb2b98a541c6328c162b371f6f98c804dffc
+SHA256: 340209b5d11a38d383379b69c1f3824d964aaf80da31bca9a62b536c63ccc7b5
+SHA512: 69f0a1ff1af93c6df2642c24d2db52af81e3c9d31a88f9c98e84622952f15b435d95c8ee9a7c0bd54e647e96b4f48e094e246f3907377d460d8283816b674878
+Homepage: https://klevix.klembyte.com
+Description: OpenPGP key of the Klevix apt repository
+ The public key apt uses to verify packages from the Klevix repository.
+
+Package: klevix-archive-keyring
+Architecture: all
+Version: 1.0~alpha1+26.12.88
+Priority: important
+Section: misc
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 10
+Filename: pool/main/k/klevix-archive-keyring/klevix-archive-keyring_1.0~alpha1+26.12.88_all.deb
+Size: 1732
+MD5sum: 8a8c23fcb4d904af3e22ead837d46519
+SHA1: 1c9601caf1ea0a65dcf16b5a83b1c7104453c0ab
+SHA256: bd4267262b20fe770a364556f5ea2c0ce669a9e3124ae9e272a4340bf7546b42
+SHA512: a068e61d2ea750a648ef47b63813495672d052acfbdc1b8d5ed0ce5f8bcaff2230921a4bd079f9a3588038c05d8461fe6f98a38d2e03c73d7a52d3968cfe780b
+Homepage: https://klevix.klembyte.com
+Description: OpenPGP key of the Klevix apt repository
+ The public key apt uses to verify packages from the Klevix repository.
+
+Package: klevix-archive-keyring
+Architecture: all
+Version: 1.0~alpha1+26.12.93
+Priority: important
+Section: misc
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 10
+Filename: pool/main/k/klevix-archive-keyring/klevix-archive-keyring_1.0~alpha1+26.12.93_all.deb
+Size: 1736
+MD5sum: 85868dddbbc7d402c4b1a4dbb6e13ed8
+SHA1: e41622793b725e8d4c50617b09a1b9a1f1a6dbf1
+SHA256: e1ca87f228dee8c64704c9dd04317e8dfde35de6b100ca981f46471665a68455
+SHA512: 1ce831976d7dfcf14dbbe9781dfc5778a77004ebcbc5038da9d2bfa110630f57fd051d18ee52ea6766264333d359f6e246d72de86d49e6c69017ac6688082d50
+Homepage: https://klevix.klembyte.com
+Description: OpenPGP key of the Klevix apt repository
+ The public key apt uses to verify packages from the Klevix repository.
+
+Package: klevix-archive-keyring
+Architecture: all
+Version: 1.0~alpha1+26.12.97
+Priority: important
+Section: misc
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 10
+Filename: pool/main/k/klevix-archive-keyring/klevix-archive-keyring_1.0~alpha1+26.12.97_all.deb
+Size: 1736
+MD5sum: be0d94623ef1218d006fe71505168027
+SHA1: dfd7ce72eac3ed30bab805b80895e945ebc88608
+SHA256: 3c0346867aefd2e0f4f38ea0a35a08893ce71480c435434d3bdb17e37c06cbd6
+SHA512: 53d4172ee7706a71069fbe273222318a15f6b42887a8e430f2b65d8a292f02b5a27e76fcf248db26dd8b053d9e7386fadd8ee542980ab74dad9c64990300191e
+Homepage: https://klevix.klembyte.com
+Description: OpenPGP key of the Klevix apt repository
+ The public key apt uses to verify packages from the Klevix repository.
+
+Package: klevix-base
+Architecture: all
+Version: 1.0~alpha1+26.12.73
+Priority: required
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 269
+Depends: base-files, klevix-archive-keyring, klevix-desktop, zsh, init-system-helpers (>= 1.52)
+Recommends: systemd-zram-generator, openssh-server, snapper
+Filename: pool/main/k/klevix-base/klevix-base_1.0~alpha1+26.12.73_all.deb
+Size: 136488
+MD5sum: 16604e969bb27136c1403f74d15a693c
+SHA1: 48e54cfcd81a3c33aca68cd8bc64eaf669861d34
+SHA256: 1b1a3621921306da1e74c0d763b269569bb6cbfec3fceb6f8c8b2117e2964cf4
+SHA512: 57203158a0800b3b2254770ef31878a93725acd5adc528506be4015ae0c75bd32eccd9394ff18fe714b8f232f195ab9d3b1a64fab67cc56d7af099bb312cac12
+Homepage: https://klevix.klembyte.com
+Description: Klevix base system identity
+ Identifies the system as Klevix: os-release, the login banner and the Klevix
+ apt repository. Every Klevix installation has this package.
+
+Package: klevix-base
+Architecture: all
+Version: 1.0~alpha1+26.12.74
+Priority: required
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 269
+Depends: base-files, klevix-archive-keyring, klevix-desktop, zsh, init-system-helpers (>= 1.52)
+Recommends: systemd-zram-generator, openssh-server, snapper
+Filename: pool/main/k/klevix-base/klevix-base_1.0~alpha1+26.12.74_all.deb
+Size: 136480
+MD5sum: 3e9e0e8016d04a7b00e1fdfc4bf6d261
+SHA1: 5b6d090d0e20e8188a7b4c7ccfaae713ab6199e4
+SHA256: d49862f2ba6d9be0f1328a4a8fbff6c7d4469b0d2d1ebabdb0235eaab1c916a3
+SHA512: d09c1abb85f2600c51737b8add459d0df1440d7149975eea6f28bbdbe5b19878860479ac27b4a1b7afabcbc7f2ac548e363e65f1115d3a74f77b0719b9896e69
+Homepage: https://klevix.klembyte.com
+Description: Klevix base system identity
+ Identifies the system as Klevix: os-release, the login banner and the Klevix
+ apt repository. Every Klevix installation has this package.
+
+Package: klevix-base
+Architecture: all
+Version: 1.0~alpha1+26.12.88
+Priority: required
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 269
+Depends: base-files, klevix-archive-keyring, klevix-desktop, zsh, init-system-helpers (>= 1.52)
+Recommends: systemd-zram-generator, openssh-server, snapper
+Filename: pool/main/k/klevix-base/klevix-base_1.0~alpha1+26.12.88_all.deb
+Size: 136488
+MD5sum: 7bd67e12df0e632f7f27fd9ac8625303
+SHA1: 5af4f5b210b74cc54e1fba7a9a03cef57663452b
+SHA256: 65182a7230d4d92304783c9cbaa209937b0f93daf8f769030469c95b3a48439e
+SHA512: adc41ad77475ba91a0b55ffb752442e46ae855937a8f5205dcb8cface5bd82ef3aa1b6d4204ae9af5689974ce6e0b21a86d0034da20762771c87985ccae3c769
+Homepage: https://klevix.klembyte.com
+Description: Klevix base system identity
+ Identifies the system as Klevix: os-release, the login banner and the Klevix
+ apt repository. Every Klevix installation has this package.
+
+Package: klevix-base
+Architecture: all
+Version: 1.0~alpha1+26.12.93
+Priority: required
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 269
+Depends: base-files, klevix-archive-keyring, klevix-desktop, zsh, init-system-helpers (>= 1.52)
+Recommends: systemd-zram-generator, openssh-server, snapper
+Filename: pool/main/k/klevix-base/klevix-base_1.0~alpha1+26.12.93_all.deb
+Size: 136476
+MD5sum: 34615a5ca4a836590a9defd46796b665
+SHA1: 547f0828f5efb8585a7b6a3ecdb1995b79504f70
+SHA256: 7bfda409546fcd9a2368e6dade283d28a64ee29cc8c5008808d730fdb9df05b7
+SHA512: f9abcbe88083afdf8c7f04af6b43bdaa79d30b0d106844266cb725142cb2c880cdbda8d543ea3dba33d95fab7fdd8f5924486050cfe90bc121743d58d05d6229
+Homepage: https://klevix.klembyte.com
+Description: Klevix base system identity
+ Identifies the system as Klevix: os-release, the login banner and the Klevix
+ apt repository. Every Klevix installation has this package.
+
+Package: klevix-base
+Architecture: all
+Version: 1.0~alpha1+26.12.97
+Priority: required
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 269
+Depends: base-files, klevix-archive-keyring, klevix-desktop, zsh, init-system-helpers (>= 1.52)
+Recommends: systemd-zram-generator, openssh-server, snapper
+Filename: pool/main/k/klevix-base/klevix-base_1.0~alpha1+26.12.97_all.deb
+Size: 136472
+MD5sum: a0db7dd4585f820bbbdcac3c0ba9230b
+SHA1: 4387da0bbb46a8b4086a981be357384aaa0e4e57
+SHA256: 02dc25475407e243fff74b43a5be322ad5a0f37d14f56d8b4636ee8ffd128839
+SHA512: 2460ef7404346a19549e70adff49121e1680d253fa19609f27211f74e6cd5710070b10924502cf6d0e193626a3c2d5c18619df9afa7f49fc6b0d55b379a95e43
+Homepage: https://klevix.klembyte.com
+Description: Klevix base system identity
+ Identifies the system as Klevix: os-release, the login banner and the Klevix
+ apt repository. Every Klevix installation has this package.
+
+Package: klevix-boot-theme
+Architecture: all
+Version: 1.0~alpha1+26.12.73
+Priority: optional
+Section: misc
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 625
+Depends: plymouth, plymouth-label, fonts-inter, grub-common, initramfs-tools
+Filename: pool/main/k/klevix-boot-theme/klevix-boot-theme_1.0~alpha1+26.12.73_all.deb
+Size: 279632
+MD5sum: 12a9a77b7ac9beefc558ada3f3c3055a
+SHA1: e66e23b4dff4d1a96ead8976547af6f3375ae858
+SHA256: 3e91a552067844986d9e76ec8dba438c0fb0bac7981a7b49f06432433f67f5e8
+SHA512: de7f56cacfa5ffa4bb7ad0c0ff4ca62bf35241184892aa80bf378bb71a011e21cb8273b6bae6582533d7a34df50510f778ffd3f712b212af460fef6c36f3acba
+Homepage: https://klevix.klembyte.com
+Description: Klevix boot menu and boot splash
+ The GRUB theme and the Plymouth boot splash of Klevix: the Spark loader on
+ Night, with a passphrase prompt for encrypted disks.
+
+Package: klevix-boot-theme
+Architecture: all
+Version: 1.0~alpha1+26.12.74
+Priority: optional
+Section: misc
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 625
+Depends: plymouth, plymouth-label, fonts-inter, grub-common, initramfs-tools
+Filename: pool/main/k/klevix-boot-theme/klevix-boot-theme_1.0~alpha1+26.12.74_all.deb
+Size: 280124
+MD5sum: e0d1fa1636f7549aca018df856e3ebff
+SHA1: 0d19373c8d014a72ab7109bd974a972ca836d871
+SHA256: 32cf05b53793279850c849a68c2e52f635e9662968d94e1e034576369f77eca1
+SHA512: 97df199f710dfdd3bc3e044b84f33e187b7736285f24f45f6f7c6008a42e83493ef7bdc52f7be361e06f467f254b7933251f857c84c2ce16987241ae95461039
+Homepage: https://klevix.klembyte.com
+Description: Klevix boot menu and boot splash
+ The GRUB theme and the Plymouth boot splash of Klevix: the Spark loader on
+ Night, with a passphrase prompt for encrypted disks.
+
+Package: klevix-boot-theme
+Architecture: all
+Version: 1.0~alpha1+26.12.88
+Priority: optional
+Section: misc
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 625
+Depends: plymouth, plymouth-label, fonts-inter, grub-common, initramfs-tools
+Filename: pool/main/k/klevix-boot-theme/klevix-boot-theme_1.0~alpha1+26.12.88_all.deb
+Size: 279576
+MD5sum: 67eb5beefbc434961a1d74205f53163f
+SHA1: 928ee33a3f22e3ef8638bc111b939f466706e77c
+SHA256: 88b7cc4551c6b97d72c584cf96c9f3af1bc3a160ce48a06a45dbb588fb82c04f
+SHA512: 531c5d6adffb2da7215ec4fd5e265937a8e3699a3e6919f76e569c53a0d562b88ffe002cd3752497a04e4c0c7ed8ecf1c675421de329b36762b178a5836c2a47
+Homepage: https://klevix.klembyte.com
+Description: Klevix boot menu and boot splash
+ The GRUB theme and the Plymouth boot splash of Klevix: the Spark loader on
+ Night, with a passphrase prompt for encrypted disks.
+
+Package: klevix-boot-theme
+Architecture: all
+Version: 1.0~alpha1+26.12.93
+Priority: optional
+Section: misc
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 625
+Depends: plymouth, plymouth-label, fonts-inter, grub-common, initramfs-tools
+Filename: pool/main/k/klevix-boot-theme/klevix-boot-theme_1.0~alpha1+26.12.93_all.deb
+Size: 280088
+MD5sum: aeed810aeb207db03f1053a2613fa49e
+SHA1: 2398442820d023d225da7d006559f876c6bc0480
+SHA256: bd8ca636f06dcc555ef2449d624142de3e7ad29437c9d9adf3c80eff89991360
+SHA512: 548b3c07ee05a2007ffebcc077b58b6b60acea2cd269b1997e1994eff932873e858bfcd0b8a8addc416f01f50bf1e0eb15d34f2974efcf8ff397eb1a216b93f9
+Homepage: https://klevix.klembyte.com
+Description: Klevix boot menu and boot splash
+ The GRUB theme and the Plymouth boot splash of Klevix: the Spark loader on
+ Night, with a passphrase prompt for encrypted disks.
+
+Package: klevix-boot-theme
+Architecture: all
+Version: 1.0~alpha1+26.12.97
+Priority: optional
+Section: misc
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 625
+Depends: plymouth, plymouth-label, fonts-inter, grub-common, initramfs-tools
+Filename: pool/main/k/klevix-boot-theme/klevix-boot-theme_1.0~alpha1+26.12.97_all.deb
+Size: 278928
+MD5sum: 91fc567115ecc49838d2ffd0e0d0dba7
+SHA1: 4035be983d8b88ac61a0281f5ca4b5f628e3f3ed
+SHA256: 775f767e4dd016ac2a7c3b61d96434acc5680536d0b84f15e1afa77ca61aa962
+SHA512: c31847e2fc0a309c60b3acc9359c6ffea8991e7261fc5950fd1841e69405ba4a9b0eab770609593ce1a6de1ec56b5b412f93e597dd97f42627fdb74b8b449298
+Homepage: https://klevix.klembyte.com
+Description: Klevix boot menu and boot splash
+ The GRUB theme and the Plymouth boot splash of Klevix: the Spark loader on
+ Night, with a passphrase prompt for encrypted disks.
+
+Package: klevix-cli
+Architecture: all
+Version: 1.0~alpha1+26.12.73
+Priority: optional
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 132
+Depends: python3 (>= 3.11), snapper, btrfs-progs, sudo, pciutils, mokutil, ntfs-3g
+Filename: pool/main/k/klevix-cli/klevix-cli_1.0~alpha1+26.12.73_all.deb
+Size: 31244
+MD5sum: 03eaeab3c3f64fc2aa0c534461978388
+SHA1: 51da481733df291a18235b8fdde2288e296ca7ca
+SHA256: 33be8efc1d7cf6bfdb8503e58270501e52d1aa5a14a147bf0168ac81f0c10ae2
+SHA512: 75adba6d13b5f946f227b4654733e46338d9ed351dff73c76725c9e48a7a2f93cf960d7a17769ba65dc52c2777fa39030d82fbd7058d40bbfe3b60bdff3f876d
+Homepage: https://klevix.klembyte.com
+Description: The klevix command
+ Keep Klevix up to date and healthy from a terminal: klevix update (with a
+ snapshot first), klevix rollback, klevix install, klevix doctor. Klevix Center
+ uses the same commands through their JSON output.
+
+Package: klevix-cli
+Architecture: all
+Version: 1.0~alpha1+26.12.74
+Priority: optional
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 132
+Depends: python3 (>= 3.11), snapper, btrfs-progs, sudo, pciutils, mokutil, ntfs-3g
+Filename: pool/main/k/klevix-cli/klevix-cli_1.0~alpha1+26.12.74_all.deb
+Size: 31260
+MD5sum: f73615f0e76ed92e1559eaa3afd0dcbc
+SHA1: b2135517d2520f1934a3cb3b36bc68c5243f0ced
+SHA256: 1db949d54f421656792ac39336cacd30d99bd2501b6be373cff692aed5aba68a
+SHA512: e008916938fe28174034498bbee5a0c0ad573d26c3806990496dc7554d1e9505d84c9f847b7663ec5299cb01904d404a73abd5c18f5ea687986219bdd9162234
+Homepage: https://klevix.klembyte.com
+Description: The klevix command
+ Keep Klevix up to date and healthy from a terminal: klevix update (with a
+ snapshot first), klevix rollback, klevix install, klevix doctor. Klevix Center
+ uses the same commands through their JSON output.
+
+Package: klevix-cli
+Architecture: all
+Version: 1.0~alpha1+26.12.88
+Priority: optional
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 135
+Depends: python3 (>= 3.11), snapper, btrfs-progs, sudo, pciutils, mokutil, ntfs-3g
+Filename: pool/main/k/klevix-cli/klevix-cli_1.0~alpha1+26.12.88_all.deb
+Size: 32016
+MD5sum: 5ca5900be2020dec55295c62be361a0c
+SHA1: 079a2d534e1d071125e4e79deda0cd20f12cf449
+SHA256: 9d5ccd2269323cd055095c75c244199def1953bfb3fef59459146bb1c009f665
+SHA512: 2507fc1ebdfac4554dc5c068b5cfadaa2fc13dedefe5d28f75e784f6e620489b2901995e5ed2b5a835de263e62c00b37f30c5c16ca911a52f4844a82f653760d
+Homepage: https://klevix.klembyte.com
+Description: The klevix command
+ Keep Klevix up to date and healthy from a terminal: klevix update (with a
+ snapshot first), klevix rollback, klevix install, klevix doctor. Klevix Center
+ uses the same commands through their JSON output.
+
+Package: klevix-cli
+Architecture: all
+Version: 1.0~alpha1+26.12.93
+Priority: optional
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 135
+Depends: python3 (>= 3.11), snapper, btrfs-progs, sudo, pciutils, mokutil, ntfs-3g
+Filename: pool/main/k/klevix-cli/klevix-cli_1.0~alpha1+26.12.93_all.deb
+Size: 32028
+MD5sum: ac179c13737b8e70670684725187b1ba
+SHA1: ebb2809316e2c98933dd31669c9a17f92103f043
+SHA256: 0c15d4286490ac7ee90c083a81b4389f0dbb33d16680531d6d3a56cd92638616
+SHA512: 999fcaf7dee392affcc7a72074c4f1ad122123e5f023398756ef6d1580b79659704f2e89141c25ffc0f2ce24b0c0b3d455df8f9dc7ecc9ba81e9e5475a1a4490
+Homepage: https://klevix.klembyte.com
+Description: The klevix command
+ Keep Klevix up to date and healthy from a terminal: klevix update (with a
+ snapshot first), klevix rollback, klevix install, klevix doctor. Klevix Center
+ uses the same commands through their JSON output.
+
+Package: klevix-cli
+Architecture: all
+Version: 1.0~alpha1+26.12.97
+Priority: optional
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 145
+Depends: python3 (>= 3.11), snapper, btrfs-progs, sudo, pciutils, mokutil, ntfs-3g, libpam-runtime, libpam-modules
+Filename: pool/main/k/klevix-cli/klevix-cli_1.0~alpha1+26.12.97_all.deb
+Size: 34468
+MD5sum: 0a9d1590af82ccb3f50365712f1d88ee
+SHA1: 07bd715ee0ca6b213e6188e0def727268ee7c03d
+SHA256: 192baae38ab97d511ff37c77e3ce9c1a757456fe745d27bdc1bff450586d5cbf
+SHA512: 9e205e9778dd34ec8ac17d8fd613d920d732c5bd6c754f6dc7d5adaca332bfb7fdf2a6bac5a044fb2f9aecf8bde6798d9227ef229effd885ada7c79e8f791566
+Homepage: https://klevix.klembyte.com
+Description: The klevix command
+ Keep Klevix up to date and healthy from a terminal: klevix update (with a
+ snapshot first), klevix rollback, klevix install, klevix doctor. Klevix Center
+ uses the same commands through their JSON output.
+
+Package: klevix-desktop
+Architecture: all
+Version: 1.0~alpha1+26.12.73
+Priority: optional
+Section: metapackages
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 9
+Depends: klevix-theme, klevix-shell, klevix-center, klevix-settings, klevix-welcome, klevix-explorer, klevix-kwin-rounded-corners, plasma-desktop, plasma-workspace, kwin-wayland, xwayland, sddm, plasma-nm, plasma-pa, powerdevil, bluedevil, kscreen, kde-cli-tools, polkit-kde-agent-1, libpam-kwallet5, xdg-desktop-portal-kde, systemsettings, kinfocenter, dolphin, ark, gwenview, okular, kwrite, kde-spectacle, plasma-systemmonitor, qml6-module-org-kde-ksysguard, breeze, breeze-gtk-theme, kde-config-gtk-style, pipewire-audio, pipewire-pulse, wireplumber, fontconfig, fonts-inter, fonts-noto-color-emoji, flatpak, power-profiles-daemon, gamemode, krdp, openssl, spice-vdagent, wezterm
+Filename: pool/main/k/klevix-desktop/klevix-desktop_1.0~alpha1+26.12.73_all.deb
+Size: 2132
+MD5sum: effb2ed17d52c842ac6289031832e720
+SHA1: 96ecf7659c7aba6a908070084997b7625d41d7a4
+SHA256: 91b6c4aa86ae95f0416a3761f2ff695dbe004c00e6110a7bdee06ee58f99535d
+SHA512: 56bae0dc64eb23918fa1fc482dc3957dbdc3a4cb768519b858e214e50add0cccd1122b5829da96d244ea28e0febd0a1f9e2fb01a8f0fd4610f1a0e0fa5e33daa
+Homepage: https://klevix.klembyte.com
+Description: The Klevix desktop
+ KDE Plasma 6 on Wayland in the Klevix look: the shell, login screen, file
+ manager, terminal, sound, network, Bluetooth, power profiles, remote desktop
+ (off by default) and Flatpak with Flathub.
+ .
+ Deliberately lean: no extra daemons at idle beyond what the desktop needs.
+
+Package: klevix-desktop
+Architecture: all
+Version: 1.0~alpha1+26.12.74
+Priority: optional
+Section: metapackages
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 9
+Depends: klevix-theme, klevix-shell, klevix-center, klevix-settings, klevix-welcome, klevix-explorer, klevix-kwin-rounded-corners, plasma-desktop, plasma-workspace, kwin-wayland, xwayland, sddm, plasma-nm, plasma-pa, powerdevil, bluedevil, kscreen, kde-cli-tools, polkit-kde-agent-1, libpam-kwallet5, xdg-desktop-portal-kde, systemsettings, kinfocenter, dolphin, ark, gwenview, okular, kwrite, kde-spectacle, plasma-systemmonitor, qml6-module-org-kde-ksysguard, breeze, breeze-gtk-theme, kde-config-gtk-style, pipewire-audio, pipewire-pulse, wireplumber, fontconfig, fonts-inter, fonts-noto-color-emoji, flatpak, power-profiles-daemon, gamemode, krdp, openssl, spice-vdagent, wezterm
+Filename: pool/main/k/klevix-desktop/klevix-desktop_1.0~alpha1+26.12.74_all.deb
+Size: 2128
+MD5sum: 70cff6f95304ea71c46e4398458cb131
+SHA1: ac5417ab857e28bf6c7696fa07f3e6d3544e9771
+SHA256: 7d4c94f9852fb3c5364ea3d08ab63c153bd678f9852df4540dc9d91d33f88c63
+SHA512: f19cca189d24398e084c6ecc6826feeaa7e511afb47232f52d29ac9f36703434af19516cf80c571a06e30570c4c638121fc2e8b20e462fba8411f68b8c01d3b8
+Homepage: https://klevix.klembyte.com
+Description: The Klevix desktop
+ KDE Plasma 6 on Wayland in the Klevix look: the shell, login screen, file
+ manager, terminal, sound, network, Bluetooth, power profiles, remote desktop
+ (off by default) and Flatpak with Flathub.
+ .
+ Deliberately lean: no extra daemons at idle beyond what the desktop needs.
+
+Package: klevix-desktop
+Architecture: all
+Version: 1.0~alpha1+26.12.88
+Priority: optional
+Section: metapackages
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 9
+Depends: klevix-theme, klevix-shell, klevix-center, klevix-settings, klevix-welcome, klevix-explorer, klevix-kwin-rounded-corners, plasma-desktop, plasma-workspace, kwin-wayland, xwayland, sddm, plasma-nm, plasma-pa, powerdevil, bluedevil, kscreen, kde-cli-tools, polkit-kde-agent-1, libpam-kwallet5, xdg-desktop-portal-kde, systemsettings, kinfocenter, dolphin, ark, gwenview, okular, kwrite, kde-spectacle, plasma-systemmonitor, qml6-module-org-kde-ksysguard, breeze, breeze-gtk-theme, kde-config-gtk-style, pipewire-audio, pipewire-pulse, wireplumber, fontconfig, fonts-inter, fonts-noto-color-emoji, flatpak, power-profiles-daemon, gamemode, krdp (>= 6.3.5-1+klevix), openssl, spice-vdagent, wezterm
+Filename: pool/main/k/klevix-desktop/klevix-desktop_1.0~alpha1+26.12.88_all.deb
+Size: 2136
+MD5sum: 698c801232cd6070bad28c11efabc908
+SHA1: 76937e183ef795657966aa4c6caa5486e596af95
+SHA256: 25fdf2b8dcf3858c2d81c66c0b7362623aa5182c9937bcc31069b8e3c37d99e8
+SHA512: 7f7a48629d53a17f3d8e4dad6c08fd87a4d699e2c58dcc1aa66634349252c3250fa8ea16f7b9b9fc8b040424d26cbe7cdbfa23ffb641c50c815c589bbfa2c685
+Homepage: https://klevix.klembyte.com
+Description: The Klevix desktop
+ KDE Plasma 6 on Wayland in the Klevix look: the shell, login screen, file
+ manager, terminal, sound, network, Bluetooth, power profiles, remote desktop
+ (off by default) and Flatpak with Flathub.
+ .
+ Deliberately lean: no extra daemons at idle beyond what the desktop needs.
+
+Package: klevix-desktop
+Architecture: all
+Version: 1.0~alpha1+26.12.93
+Priority: optional
+Section: metapackages
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 9
+Depends: klevix-theme, klevix-shell, klevix-center, klevix-settings, klevix-welcome, klevix-explorer, klevix-kwin-rounded-corners, plasma-desktop, plasma-workspace, kwin-wayland, xwayland, sddm, plasma-nm, plasma-pa, powerdevil, bluedevil, kscreen, kde-cli-tools, polkit-kde-agent-1, libpam-kwallet5, xdg-desktop-portal-kde, systemsettings, kinfocenter, dolphin, ark, gwenview, okular, kwrite, kde-spectacle, plasma-systemmonitor, qml6-module-org-kde-ksysguard, breeze, breeze-gtk-theme, kde-config-gtk-style, pipewire-audio, pipewire-pulse, wireplumber, fontconfig, fonts-inter, fonts-noto-color-emoji, flatpak, power-profiles-daemon, gamemode, krdp (>= 6.3.5-1+klevix), openssl, spice-vdagent, wezterm
+Filename: pool/main/k/klevix-desktop/klevix-desktop_1.0~alpha1+26.12.93_all.deb
+Size: 2140
+MD5sum: 7ac0d9980dc19155c7b9c39aaf65b8f7
+SHA1: 9f2d300cfd65fd25c7481efd59887721e1e38ebc
+SHA256: bc001856d78674103af0a75aee16143e678fa7e816260a287f48d9731c2353bb
+SHA512: a724e89c8f8e56171eb69f95dc8efe22637792348cc80eaf8c2d78494ea2d7368680f9b209e1e007b229d2fb6df77aa30ebb8e523295bc20d3f5024a107522f9
+Homepage: https://klevix.klembyte.com
+Description: The Klevix desktop
+ KDE Plasma 6 on Wayland in the Klevix look: the shell, login screen, file
+ manager, terminal, sound, network, Bluetooth, power profiles, remote desktop
+ (off by default) and Flatpak with Flathub.
+ .
+ Deliberately lean: no extra daemons at idle beyond what the desktop needs.
+
+Package: klevix-desktop
+Architecture: all
+Version: 1.0~alpha1+26.12.97
+Priority: optional
+Section: metapackages
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 9
+Depends: klevix-theme, klevix-shell, klevix-center, klevix-settings, klevix-welcome, klevix-explorer, klevix-kwin-rounded-corners, plasma-desktop, plasma-workspace, kwin-wayland, xwayland, sddm, plasma-nm, plasma-pa, powerdevil, bluedevil, kscreen, kde-cli-tools, polkit-kde-agent-1, libpam-kwallet5, xdg-desktop-portal-kde, systemsettings, kinfocenter, dolphin, ark, gwenview, okular, kwrite, kde-spectacle, plasma-systemmonitor, qml6-module-org-kde-ksysguard, breeze, breeze-gtk-theme, kde-config-gtk-style, pipewire-audio, pipewire-pulse, wireplumber, fontconfig, fonts-inter, fonts-noto-color-emoji, flatpak, power-profiles-daemon, gamemode, krdp (>= 6.3.5-1+klevix), openssl, spice-vdagent, wezterm
+Filename: pool/main/k/klevix-desktop/klevix-desktop_1.0~alpha1+26.12.97_all.deb
+Size: 2140
+MD5sum: 5c917ffa70429c45e0a82ceeb513cee6
+SHA1: edd3bc4897d398f0dcf2a0f9403187ab5b347117
+SHA256: 56b87c7b76ad782638387b18a199ecb206d17653ecf5ac29b89376c037747846
+SHA512: ab1073a3fcdee66daa9bce1f1144de0337d49ee7b1cb5e227525191b02659c8682aebe03c961b63de996237ba8c7e4cd730498634eaee28f3b554a6eb049784c
+Homepage: https://klevix.klembyte.com
+Description: The Klevix desktop
+ KDE Plasma 6 on Wayland in the Klevix look: the shell, login screen, file
+ manager, terminal, sound, network, Bluetooth, power profiles, remote desktop
+ (off by default) and Flatpak with Flathub.
+ .
+ Deliberately lean: no extra daemons at idle beyond what the desktop needs.
+
+Package: klevix-icons
+Architecture: all
+Version: 1.0~alpha1+26.12.73
+Priority: optional
+Section: misc
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 56064
+Depends: hicolor-icon-theme, breeze-icon-theme
+Filename: pool/main/k/klevix-icons/klevix-icons_1.0~alpha1+26.12.73_all.deb
+Size: 6317084
+MD5sum: 938e44f15ddf0481796eb9e8d9cde49c
+SHA1: 554175d75677f6fd2ea032a69f26e4eeaed471e5
+SHA256: 961c80669f70f911031cb09d00002260d862f1b2e0ad5885cacce96a0751fb1a
+SHA512: 9ac3a51f7466f3229028eba264c84f11f9e6e57d650904d33649e35e81a36af4241527d786bc74d874d42bff482c5e84b0397af1ea7ddb1a35ceff3ec51ac758
+Homepage: https://github.com/yeyushengfan258/Win11-icon-theme
+Description: Klevix icon theme
+ A rounded, colourful icon theme in a style familiar from current desktop
+ systems, in a light and a dark variant. Based on Win11-icon-theme by
+ yeyushengfan258 (GPL-3.0), installed under the Klevix name.
+
+Package: klevix-icons
+Architecture: all
+Version: 1.0~alpha1+26.12.74
+Priority: optional
+Section: misc
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 56064
+Depends: hicolor-icon-theme, breeze-icon-theme
+Filename: pool/main/k/klevix-icons/klevix-icons_1.0~alpha1+26.12.74_all.deb
+Size: 6317136
+MD5sum: de8f6bd32edd3ace57e0f85980a452ca
+SHA1: 6d0906179d2ee183b6d178330888744693931f14
+SHA256: bf57fd470e6dd4a18a8727c22688459e4d00e62f8533c394cbe3ec66438d91ff
+SHA512: 96e0481fbcc22f045984ba528fbf96649415369697f34b59620abe084a0683dc6e19e05b9e59ac71e946b2556c75e71e38ae499b76fc5f905c746476a1423ffc
+Homepage: https://github.com/yeyushengfan258/Win11-icon-theme
+Description: Klevix icon theme
+ A rounded, colourful icon theme in a style familiar from current desktop
+ systems, in a light and a dark variant. Based on Win11-icon-theme by
+ yeyushengfan258 (GPL-3.0), installed under the Klevix name.
+
+Package: klevix-icons
+Architecture: all
+Version: 1.0~alpha1+26.12.88
+Priority: optional
+Section: misc
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 56064
+Depends: hicolor-icon-theme, breeze-icon-theme
+Filename: pool/main/k/klevix-icons/klevix-icons_1.0~alpha1+26.12.88_all.deb
+Size: 6316836
+MD5sum: 0dc8c0af85c3f261a9e25ee1d5221858
+SHA1: 091e4933d0c10767f7038d78ebad6bcf3b72923d
+SHA256: 116f821ea255cedd6bdb42e857c10ad21418e2bd7e833131583610ee6f9bfcf8
+SHA512: abd5d55f204dd3304434177a41fa022b5852be029881ad3006d3c8eef1fda31360875c1f37294bf6cd20e5b08c0c7f5d8e5fb925a4802533aa345094eb506a5a
+Homepage: https://github.com/yeyushengfan258/Win11-icon-theme
+Description: Klevix icon theme
+ A rounded, colourful icon theme in a style familiar from current desktop
+ systems, in a light and a dark variant. Based on Win11-icon-theme by
+ yeyushengfan258 (GPL-3.0), installed under the Klevix name.
+
+Package: klevix-icons
+Architecture: all
+Version: 1.0~alpha1+26.12.93
+Priority: optional
+Section: misc
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 56064
+Depends: hicolor-icon-theme, breeze-icon-theme
+Filename: pool/main/k/klevix-icons/klevix-icons_1.0~alpha1+26.12.93_all.deb
+Size: 6316820
+MD5sum: 5911cbe1dbed442b0d75d7079061cd14
+SHA1: ce43353f8ea5c2a5315dfc2d9dc93089a8361f83
+SHA256: 1bb53972cc6ca5f1a8c5f3bb069da84012c6c31477659150ca470c122553b2b1
+SHA512: c43ff31c17f0965ec47268da2d3eb538f9b1a175f7902ad475ec47c6c7db8a9f12f037c5a415a58c9417171ba0f88aea238625f9e9aa1c6805ea9eb783f382a8
+Homepage: https://github.com/yeyushengfan258/Win11-icon-theme
+Description: Klevix icon theme
+ A rounded, colourful icon theme in a style familiar from current desktop
+ systems, in a light and a dark variant. Based on Win11-icon-theme by
+ yeyushengfan258 (GPL-3.0), installed under the Klevix name.
+
+Package: klevix-icons
+Architecture: all
+Version: 1.0~alpha1+26.12.97
+Priority: optional
+Section: misc
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 56064
+Depends: hicolor-icon-theme, breeze-icon-theme
+Filename: pool/main/k/klevix-icons/klevix-icons_1.0~alpha1+26.12.97_all.deb
+Size: 6317268
+MD5sum: 51b000ecacb29e4e2051279a79a16037
+SHA1: f5bd1d9d33954405763e7b52c104631827ca8aca
+SHA256: 861a5dac62ab652c473c7bb13427ed83a15906fc2b6d7fb98b1fcc5a22e805e6
+SHA512: 59b181ad45905e857bec94fa1e7ca4d3324e52532a476b32d15b48e0039e6cca9f96d48473cfec44c3c74ee5b339fd8326031b1771b7082e12f4f8873f3cd794
+Homepage: https://github.com/yeyushengfan258/Win11-icon-theme
+Description: Klevix icon theme
+ A rounded, colourful icon theme in a style familiar from current desktop
+ systems, in a light and a dark variant. Based on Win11-icon-theme by
+ yeyushengfan258 (GPL-3.0), installed under the Klevix name.
+
+Package: klevix-installer
+Architecture: all
+Version: 1.0~alpha1+26.12.73
+Priority: optional
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 204
+Depends: python3 (>= 3.11), python3-textual, python3-yaml, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtquick, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qt6-svg-plugins, qt6-wayland, cage, fonts-inter, libgl1-mesa-dri, btrfs-progs, console-setup, cryptsetup, dosfstools, e2fsprogs, gdisk, network-manager, openssl, parted, squashfs-tools, udev, util-linux
+Filename: pool/main/k/klevix-installer/klevix-installer_1.0~alpha1+26.12.73_all.deb
+Size: 44180
+MD5sum: 314752be1254b55a4d4ff3d9547b1419
+SHA1: 6d59fd2adc1de8a66f0851a07cbba3d4eb0a76ec
+SHA256: 6f465e0c36bfc8f9fb8b0b9ac2e61bdc73829764078c598d848e9a3c20d69ed7
+SHA512: 31a521a56deeea5325c5f02f603fcfddaa550c2cc78c3b1de19be4f6c4ecc44d4af503a01c0cad507649731c6e9fb557a94991979543b00389918a7fc6792ace
+Homepage: https://klevix.klembyte.com
+Description: Klevix text installer
+ Keyboard-driven installer that runs on the first console of the Klevix ISO.
+ It is removed from the installed system.
+
+Package: klevix-installer
+Architecture: all
+Version: 1.0~alpha1+26.12.74
+Priority: optional
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 204
+Depends: python3 (>= 3.11), python3-textual, python3-yaml, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtquick, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qt6-svg-plugins, qt6-wayland, cage, fonts-inter, libgl1-mesa-dri, btrfs-progs, console-setup, cryptsetup, dosfstools, e2fsprogs, gdisk, network-manager, openssl, parted, squashfs-tools, udev, util-linux
+Filename: pool/main/k/klevix-installer/klevix-installer_1.0~alpha1+26.12.74_all.deb
+Size: 44184
+MD5sum: 0c546796ed2f0d7c1b3a39285fc555fa
+SHA1: f82a91525e89206507dc2e11d54fa8963a61a9f2
+SHA256: e3e0b82fa0c75eee056fa4c8badeb53446a11e7fb74fc4e61a53a56ec2d9c70c
+SHA512: 31c1102f748747d46f348364a3b006f28e72b270c371f76822b7aa412e3e16fa6771460d59c989719ecf09a01807372b944e0383640bb87f3967b38a2a03481f
+Homepage: https://klevix.klembyte.com
+Description: Klevix text installer
+ Keyboard-driven installer that runs on the first console of the Klevix ISO.
+ It is removed from the installed system.
+
+Package: klevix-installer
+Architecture: all
+Version: 1.0~alpha1+26.12.88
+Priority: optional
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 204
+Depends: python3 (>= 3.11), python3-textual, python3-yaml, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtquick, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qt6-svg-plugins, qt6-wayland, cage, fonts-inter, libgl1-mesa-dri, btrfs-progs, console-setup, cryptsetup, dosfstools, e2fsprogs, gdisk, network-manager, openssl, parted, squashfs-tools, udev, util-linux
+Filename: pool/main/k/klevix-installer/klevix-installer_1.0~alpha1+26.12.88_all.deb
+Size: 44180
+MD5sum: f9714de1b70f4b45d7d3096d49442051
+SHA1: 303467417a59d025ca0771d74f4313f12a853ab5
+SHA256: da692956617ab02ef1f31faed0c17e0c82687fe682180679823f750e8741df52
+SHA512: 1f8457753d4ae28bfcae54175460f44a8ae1e1529467d30b4258d4e4299a37fcd821b352e37bd555327d35fa3390746b56be59987421d0f5dfc85f1bfc064ea6
+Homepage: https://klevix.klembyte.com
+Description: Klevix text installer
+ Keyboard-driven installer that runs on the first console of the Klevix ISO.
+ It is removed from the installed system.
+
+Package: klevix-installer
+Architecture: all
+Version: 1.0~alpha1+26.12.93
+Priority: optional
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 204
+Depends: python3 (>= 3.11), python3-textual, python3-yaml, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtquick, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qt6-svg-plugins, qt6-wayland, cage, fonts-inter, libgl1-mesa-dri, btrfs-progs, console-setup, cryptsetup, dosfstools, e2fsprogs, gdisk, network-manager, openssl, parted, squashfs-tools, udev, util-linux
+Filename: pool/main/k/klevix-installer/klevix-installer_1.0~alpha1+26.12.93_all.deb
+Size: 44196
+MD5sum: a3f1a7795e9069452d346c71c53641f9
+SHA1: 424ce378f549aa540426c206e8ae39d9d5bf46bb
+SHA256: 004859bed590b04395ca48b8f4c35efcced2b9b9c6ce8f16d78f8a8da416c7e3
+SHA512: 5d4799304a94521780da8c10f87f5ae9010a90fd00c2fa144531147bb4e903cbc46cd2a313542d1a62018d4a02e38a1462ea7c5d04d404d0e9468d4fb31519c6
+Homepage: https://klevix.klembyte.com
+Description: Klevix text installer
+ Keyboard-driven installer that runs on the first console of the Klevix ISO.
+ It is removed from the installed system.
+
+Package: klevix-installer
+Architecture: all
+Version: 1.0~alpha1+26.12.97
+Priority: optional
+Section: admin
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 204
+Depends: python3 (>= 3.11), python3-textual, python3-yaml, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtquick, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qt6-svg-plugins, qt6-wayland, cage, fonts-inter, libgl1-mesa-dri, btrfs-progs, console-setup, cryptsetup, dosfstools, e2fsprogs, gdisk, network-manager, openssl, parted, squashfs-tools, udev, util-linux
+Filename: pool/main/k/klevix-installer/klevix-installer_1.0~alpha1+26.12.97_all.deb
+Size: 44176
+MD5sum: dd0817d6884ef6b04ed5ba6713bc57e5
+SHA1: 93e2c22c2915ee5d07bcbd3a830908a167ced63f
+SHA256: 69c9988e297d76e651e4da34cf7d86aa28c23816c67ed37c0150161397da0d14
+SHA512: 6fdd12ec8cad4ed4510fb1b919475e591dcfdab61faaabb25a2e39c8872d23e85ca5a02dd881f0078362f0a7449f312d047b595935a8c1b0267aecfd405000e5
+Homepage: https://klevix.klembyte.com
+Description: Klevix text installer
+ Keyboard-driven installer that runs on the first console of the Klevix ISO.
+ It is removed from the installed system.
+
+Package: klevix-kwin-rounded-corners
+Architecture: amd64
+Version: 1.0~alpha1+26.12.73
+Priority: optional
+Section: x11
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 620
+Depends: libc6 (>= 2.35), libepoxy0 (>= 1.0), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilscore6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkwin6 (>= 4:6.3.6), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), kwin-wayland (>= 4:6.3.6), kwin-wayland (<< 4:6.4~), qt6-base-private-abi (= 6.8.2)
+Filename: pool/main/k/klevix-kwin-rounded-corners/klevix-kwin-rounded-corners_1.0~alpha1+26.12.73_amd64.deb
+Size: 273416
+MD5sum: 412fc11b92d2268081dd7d17eea74015
+SHA1: 00fa8adbef0bb846d7a0d382e810e8fad1cb47a2
+SHA256: 63c2c058e19b70fd08ef26312bf8a88a1b02ed6c46a884b9b2e150bbaae64d39
+SHA512: 62fcb1046457fab8501c6b0491a3cbbb7b355ecd3ebf747554834ef9f843eb9e922c575fece3a8f275a92d2734cd99bf1411a4bd36c92f44f52a6f13562b9242
+Homepage: https://github.com/matinlotfali/KDE-Rounded-Corners
+Description: Rounded window corners for the Klevix desktop
+ A KWin effect that rounds all four corners of every window, with outlines
+ and shadows that follow the rounded shape. Maximized, tiled and full-screen
+ windows keep square corners.
+ .
+ Upstream KDE-Rounded-Corners by Matin Lotfaliei and contributors (GPL-3.0),
+ built for the KWin release in Debian (Wayland session).
+
+Package: klevix-kwin-rounded-corners
+Architecture: amd64
+Version: 1.0~alpha1+26.12.74
+Priority: optional
+Section: x11
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 620
+Depends: libc6 (>= 2.35), libepoxy0 (>= 1.0), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilscore6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkwin6 (>= 4:6.3.6), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), kwin-wayland (>= 4:6.3.6), kwin-wayland (<< 4:6.4~), qt6-base-private-abi (= 6.8.2)
+Filename: pool/main/k/klevix-kwin-rounded-corners/klevix-kwin-rounded-corners_1.0~alpha1+26.12.74_amd64.deb
+Size: 273700
+MD5sum: 97952de9c844a31c4cd3c0e72acdf839
+SHA1: 31a03da35058ab25d2b182b84948ba05b963f1c3
+SHA256: 1069f7f5632ead6c465208f86590e80e4163f484d7095a449aab883a90e86d9c
+SHA512: 5f28245eff178f7400e71fa080eeb6fb972f37bcd1bb34e5f16b45b33d04c0a70037cd10aee1adcbd73ba46feec454e3dd5b33b4f8921fa302b960e85ad6a8a3
+Homepage: https://github.com/matinlotfali/KDE-Rounded-Corners
+Description: Rounded window corners for the Klevix desktop
+ A KWin effect that rounds all four corners of every window, with outlines
+ and shadows that follow the rounded shape. Maximized, tiled and full-screen
+ windows keep square corners.
+ .
+ Upstream KDE-Rounded-Corners by Matin Lotfaliei and contributors (GPL-3.0),
+ built for the KWin release in Debian (Wayland session).
+
+Package: klevix-kwin-rounded-corners
+Architecture: amd64
+Version: 1.0~alpha1+26.12.88
+Priority: optional
+Section: x11
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 620
+Depends: libc6 (>= 2.35), libepoxy0 (>= 1.0), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilscore6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkwin6 (>= 4:6.3.6), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), kwin-wayland (>= 4:6.3.6), kwin-wayland (<< 4:6.4~), qt6-base-private-abi (= 6.8.2)
+Filename: pool/main/k/klevix-kwin-rounded-corners/klevix-kwin-rounded-corners_1.0~alpha1+26.12.88_amd64.deb
+Size: 273328
+MD5sum: 45a824f9bdac8e31b4d3cb99973eedbb
+SHA1: 5c40c9b8f78d4480052b337127599a226b9017ae
+SHA256: e1b0e002ec8165d849de821375f3584bb1c5bc377c13448a16486e3acfabed8d
+SHA512: 03189074aa1e71b0e0b4fbd51d9dbaba86abee418fe63b706f86bd0f20cfc077b0f055acdea1275c5f0a452c2f003ec1b62a0e85c2c6bb860da50f0d3283c801
+Homepage: https://github.com/matinlotfali/KDE-Rounded-Corners
+Description: Rounded window corners for the Klevix desktop
+ A KWin effect that rounds all four corners of every window, with outlines
+ and shadows that follow the rounded shape. Maximized, tiled and full-screen
+ windows keep square corners.
+ .
+ Upstream KDE-Rounded-Corners by Matin Lotfaliei and contributors (GPL-3.0),
+ built for the KWin release in Debian (Wayland session).
+
+Package: klevix-kwin-rounded-corners
+Architecture: amd64
+Version: 1.0~alpha1+26.12.93
+Priority: optional
+Section: x11
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 620
+Depends: libc6 (>= 2.35), libepoxy0 (>= 1.0), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilscore6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkwin6 (>= 4:6.3.6), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), kwin-wayland (>= 4:6.3.6), kwin-wayland (<< 4:6.4~), qt6-base-private-abi (= 6.8.2)
+Filename: pool/main/k/klevix-kwin-rounded-corners/klevix-kwin-rounded-corners_1.0~alpha1+26.12.93_amd64.deb
+Size: 273640
+MD5sum: 8c95b6adedb632751e1cb86d8cfc4313
+SHA1: 0524eb706a4fa10ea86f13cb6fe0f8a3da498a75
+SHA256: 20b316b50362047c21b0cd0c61e8d5c5352384f1aa26fd122028ec7fb9d0f3f6
+SHA512: ed7a80df36a400967288d0d62a713f7456f4e41003ea441c02bedc726ca0a71adf1c2ece3e8ec4a8dd25b396ccdbaf4d5b75165a66db548c46b3420392ace731
+Homepage: https://github.com/matinlotfali/KDE-Rounded-Corners
+Description: Rounded window corners for the Klevix desktop
+ A KWin effect that rounds all four corners of every window, with outlines
+ and shadows that follow the rounded shape. Maximized, tiled and full-screen
+ windows keep square corners.
+ .
+ Upstream KDE-Rounded-Corners by Matin Lotfaliei and contributors (GPL-3.0),
+ built for the KWin release in Debian (Wayland session).
+
+Package: klevix-kwin-rounded-corners
+Architecture: amd64
+Version: 1.0~alpha1+26.12.97
+Priority: optional
+Section: x11
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 620
+Depends: libc6 (>= 2.35), libepoxy0 (>= 1.0), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilscore6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkwin6 (>= 4:6.3.6), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11), kwin-wayland (>= 4:6.3.6), kwin-wayland (<< 4:6.4~), qt6-base-private-abi (= 6.8.2)
+Filename: pool/main/k/klevix-kwin-rounded-corners/klevix-kwin-rounded-corners_1.0~alpha1+26.12.97_amd64.deb
+Size: 273512
+MD5sum: 97c8b5b34d5a5835da37079aab2ca3cf
+SHA1: a22c394f28c79ca6741336b03a4e2e4685107d49
+SHA256: ef1ca76acf75e70fd8b92eca5662839c3276ac613449470d5bd0bcc38e1cab92
+SHA512: 9903c3114387cc1b0d73145b775dd6525cce2e94b76c01c066e4e97eeaec400a358e0487a5603269c90e072a20218315e992cb471aca67d36684db3dc7d3bfb4
+Homepage: https://github.com/matinlotfali/KDE-Rounded-Corners
+Description: Rounded window corners for the Klevix desktop
+ A KWin effect that rounds all four corners of every window, with outlines
+ and shadows that follow the rounded shape. Maximized, tiled and full-screen
+ windows keep square corners.
+ .
+ Upstream KDE-Rounded-Corners by Matin Lotfaliei and contributors (GPL-3.0),
+ built for the KWin release in Debian (Wayland session).
+
+Package: klevix-shell
+Architecture: all
+Version: 1.0~alpha1+26.12.73
+Priority: optional
+Section: x11
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 93
+Depends: plasma-workspace, qml6-module-org-kde-coreaddons, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-ksysguard, qml6-module-org-kde-kirigami, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, libnotificationmanager1, network-manager, pulseaudio-utils, rfkill, dbus-bin, power-profiles-daemon, klevix-cli
+Filename: pool/main/k/klevix-shell/klevix-shell_1.0~alpha1+26.12.73_all.deb
+Size: 15252
+MD5sum: 873b7dfe01c93bc236578d286d286e49
+SHA1: 1895d608c12b96b062de1432defda90b4b99faf1
+SHA256: 305c8679f11fd6bc2e07de31c91c5d3d891ec6fac535618567fabfec77b4fa9e
+SHA512: 113d49d1b6da03dd029e614fa9b90397d927395c2a28098378fac1a9cfaa4792893ae1c3581c5973e0a844b1b7f115f79c4cec7ece02cf57203deb341bfd066e
+Homepage: https://klevix.klembyte.com
+Description: Klevix start menu, Task View and quick settings
+ The Klevix taskbar widgets: the start menu with pinned apps, search, system
+ status and calendar; the Task View button; and one panel for quick settings
+ and notifications.
+
+Package: klevix-shell
+Architecture: all
+Version: 1.0~alpha1+26.12.74
+Priority: optional
+Section: x11
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 93
+Depends: plasma-workspace, qml6-module-org-kde-coreaddons, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-ksysguard, qml6-module-org-kde-kirigami, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, libnotificationmanager1, network-manager, pulseaudio-utils, rfkill, dbus-bin, power-profiles-daemon, klevix-cli
+Filename: pool/main/k/klevix-shell/klevix-shell_1.0~alpha1+26.12.74_all.deb
+Size: 15260
+MD5sum: 9527d0ed13b8c29d1bc7c498153453da
+SHA1: 13891d224a633cfd99504d29964a51e351b7b32a
+SHA256: 3af59bce410d0c49cb7fc416d185f88b5ed3b8e46db467af0f351f2c01a09c81
+SHA512: 3fcb7325f78f3247fc593b511c9141a50ca5382b452b7fa68144ffe0a68ba7eb94597d6c6a631844e647ec05162818236569238f93fde08ceba53c23b0975f05
+Homepage: https://klevix.klembyte.com
+Description: Klevix start menu, Task View and quick settings
+ The Klevix taskbar widgets: the start menu with pinned apps, search, system
+ status and calendar; the Task View button; and one panel for quick settings
+ and notifications.
+
+Package: klevix-shell
+Architecture: all
+Version: 1.0~alpha1+26.12.88
+Priority: optional
+Section: x11
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 93
+Depends: plasma-workspace, qml6-module-org-kde-coreaddons, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-ksysguard, qml6-module-org-kde-kirigami, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, libnotificationmanager1, network-manager, pulseaudio-utils, rfkill, dbus-bin, power-profiles-daemon, klevix-cli
+Filename: pool/main/k/klevix-shell/klevix-shell_1.0~alpha1+26.12.88_all.deb
+Size: 15256
+MD5sum: 181de10b6a9c1bb016af27dd97f7c101
+SHA1: df877fbae1d51975064228182b0a7431f8f5f94c
+SHA256: 2dce754ddfcca062605929751bfc46cf10a709cb86fcf0f80cfbee37c78cd628
+SHA512: e333e768446cd9fd2ae0bf0ab6f63344ca00383f32ff6c51439bfcbfeeb39bb0649d1c82794b75a64c426300d14af9a2dd0ae439cfdfec03c505a34270114985
+Homepage: https://klevix.klembyte.com
+Description: Klevix start menu, Task View and quick settings
+ The Klevix taskbar widgets: the start menu with pinned apps, search, system
+ status and calendar; the Task View button; and one panel for quick settings
+ and notifications.
+
+Package: klevix-shell
+Architecture: all
+Version: 1.0~alpha1+26.12.93
+Priority: optional
+Section: x11
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 93
+Depends: plasma-workspace, qml6-module-org-kde-coreaddons, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-ksysguard, qml6-module-org-kde-kirigami, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, libnotificationmanager1, network-manager, pulseaudio-utils, rfkill, dbus-bin, power-profiles-daemon, klevix-cli
+Filename: pool/main/k/klevix-shell/klevix-shell_1.0~alpha1+26.12.93_all.deb
+Size: 15244
+MD5sum: 4971c470ce95f43826a670a0deec762e
+SHA1: 04338662d4ebcd7b3599fba1eaba30f5fa6bb6e1
+SHA256: 2e4aaedbdacbc40a53d3e6cb3b29bd878d851339b516db3631ac981cc830ea35
+SHA512: e5010641ef639cd5488abc8a0f30756d65afb696934f9efaa7294d601362baab263dffb948efcaeb2c435eeddbdcc342c6a30d80713cba044baa4c03cbdf9cd0
+Homepage: https://klevix.klembyte.com
+Description: Klevix start menu, Task View and quick settings
+ The Klevix taskbar widgets: the start menu with pinned apps, search, system
+ status and calendar; the Task View button; and one panel for quick settings
+ and notifications.
+
+Package: klevix-shell
+Architecture: all
+Version: 1.0~alpha1+26.12.97
+Priority: optional
+Section: x11
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 93
+Depends: plasma-workspace, qml6-module-org-kde-coreaddons, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-ksysguard, qml6-module-org-kde-kirigami, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, libnotificationmanager1, network-manager, pulseaudio-utils, rfkill, dbus-bin, power-profiles-daemon, klevix-cli
+Filename: pool/main/k/klevix-shell/klevix-shell_1.0~alpha1+26.12.97_all.deb
+Size: 15252
+MD5sum: 744d2f33c2f7fca801b7c616e75c8ded
+SHA1: 8cedd6084b850b9bb25cab4713e143b791bfed7a
+SHA256: 99ec6c0cef03b1243897ec768cd7c7b02709a63233923bd4ff6cbb044b7a63b8
+SHA512: 0dd2612a765169c23be471160c5c06052057400666cb32fbd21ac094b9242846ff221add4245ed446298c43cab90f815708c98001e54e72c3d4aa4eed33dd7b0
+Homepage: https://klevix.klembyte.com
+Description: Klevix start menu, Task View and quick settings
+ The Klevix taskbar widgets: the start menu with pinned apps, search, system
+ status and calendar; the Task View button; and one panel for quick settings
+ and notifications.
+
+Package: klevix-theme
+Architecture: all
+Version: 1.0~alpha1+26.12.73
+Priority: optional
+Section: x11
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 11518
+Depends: klevix-icons, fonts-inter, fonts-hack, breeze, breeze-cursor-theme, sddm, plasma-workspace, layer-shell-qt, qml6-module-qtquick-effects
+Filename: pool/main/k/klevix-theme/klevix-theme_1.0~alpha1+26.12.73_all.deb
+Size: 10647556
+MD5sum: 3c6ba273c439795f9fa9935405ed61d5
+SHA1: d2f40d2a0b6bffa51eb4a409d713df42a10e1c32
+SHA256: 29fd39c692c13005bd0ef3de04002fa6094949da785c630fa9082ad41d6e12f9
+SHA512: 3999ed7c2afd3f955d9e1ca6741f4516855a861c268b24d32540f3c6cdc5cea1445766105e96a4c1dfac4f21086fe9ffd056b10accb77eb61b36fed2b339efcb
+Homepage: https://klevix.klembyte.com
+Description: The Klevix desktop look
+ Colour schemes (dark by default, Spark Orange accent), the Klevix
+ look-and-feel with a centred, floating taskbar, the wallpaper, login and
+ lock screen, Windows-familiar shortcuts, notification and power defaults,
+ and lite mode.
+
+Package: klevix-theme
+Architecture: all
+Version: 1.0~alpha1+26.12.74
+Priority: optional
+Section: x11
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 11518
+Depends: klevix-icons, fonts-inter, fonts-hack, breeze, breeze-cursor-theme, sddm, plasma-workspace, layer-shell-qt, qml6-module-qtquick-effects
+Filename: pool/main/k/klevix-theme/klevix-theme_1.0~alpha1+26.12.74_all.deb
+Size: 10647552
+MD5sum: 4ed11d48ea64dff1750f9b7a65c82570
+SHA1: 6106fe61fbe1ba218d931bd856a9d9d72906f6ca
+SHA256: de87d8d3ee58296818e18c276ead1ef55d9fcf8db28c9eb8a8d738e37293c24a
+SHA512: e69b1147a59f8333747a7ee85e12fba971b750aed124e0c9dbc5363a3b89b4866dd6d20e82578210a6998a17e8e994be76a5ff96ae80aa11c3e9a41209249b40
+Homepage: https://klevix.klembyte.com
+Description: The Klevix desktop look
+ Colour schemes (dark by default, Spark Orange accent), the Klevix
+ look-and-feel with a centred, floating taskbar, the wallpaper, login and
+ lock screen, Windows-familiar shortcuts, notification and power defaults,
+ and lite mode.
+
+Package: klevix-theme
+Architecture: all
+Version: 1.0~alpha1+26.12.88
+Priority: optional
+Section: x11
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 11519
+Depends: klevix-icons, fonts-inter, fonts-hack, breeze, breeze-cursor-theme, sddm, plasma-workspace, layer-shell-qt, qml6-module-qtquick-effects
+Filename: pool/main/k/klevix-theme/klevix-theme_1.0~alpha1+26.12.88_all.deb
+Size: 10647816
+MD5sum: 5dcf5ebe90efcdab53e4a19e968ff953
+SHA1: e993d2309a6c362281a9191daf3fece5fce387c7
+SHA256: a1e18f554ad34012c05af180a314be17e84d2b2abcd372796b5ad2c9f9a98334
+SHA512: e50f659d6492b3f4e04dffa7a9bd9aa4685b0fc7df3da188b80385600c7ee3b436db7b317ca61e642f8483faa9463a3376e973626c0c658daf44cd28213113f4
+Homepage: https://klevix.klembyte.com
+Description: The Klevix desktop look
+ Colour schemes (dark by default, Spark Orange accent), the Klevix
+ look-and-feel with a centred, floating taskbar, the wallpaper, login and
+ lock screen, Windows-familiar shortcuts, notification and power defaults,
+ and lite mode.
+
+Package: klevix-theme
+Architecture: all
+Version: 1.0~alpha1+26.12.93
+Priority: optional
+Section: x11
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 11519
+Depends: klevix-icons, fonts-inter, fonts-hack, breeze, breeze-cursor-theme, sddm, plasma-workspace, layer-shell-qt, qml6-module-qtquick-effects
+Filename: pool/main/k/klevix-theme/klevix-theme_1.0~alpha1+26.12.93_all.deb
+Size: 10647812
+MD5sum: 47516be88010976e73177810720db07a
+SHA1: c0ff2d6d863ef625f23e41f4f2f22ec7ec2d3117
+SHA256: b0d4084795941f24472a681cbeb06739573e1395d575c284b1efcf6a67c7746e
+SHA512: 50f4c6dce5eb67c7378d50fd85c5aa18ec83b4cc812435ccd80f1ac712411a156561517895a271c461df3c250e47d09415b0c217eda0d52c0bf328e695ce3a67
+Homepage: https://klevix.klembyte.com
+Description: The Klevix desktop look
+ Colour schemes (dark by default, Spark Orange accent), the Klevix
+ look-and-feel with a centred, floating taskbar, the wallpaper, login and
+ lock screen, Windows-familiar shortcuts, notification and power defaults,
+ and lite mode.
+
+Package: klevix-theme
+Architecture: all
+Version: 1.0~alpha1+26.12.97
+Priority: optional
+Section: x11
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 11519
+Depends: klevix-icons, fonts-inter, fonts-hack, breeze, breeze-cursor-theme, sddm, plasma-workspace, layer-shell-qt, qml6-module-qtquick-effects
+Filename: pool/main/k/klevix-theme/klevix-theme_1.0~alpha1+26.12.97_all.deb
+Size: 10647812
+MD5sum: 6be10074612c163c461e52d5a70dc9e2
+SHA1: a929237b2a6d6d0369d53b48630991fc8e980eb6
+SHA256: 24bcaef978de932335b7978188bf33343a7ddbb84686aeea34c98dbe60d9c26b
+SHA512: b15dfa685921830032d1f3935d0643e4d69ee54c1228b428e7c6829b8a158393aa06c047af841e54c97c54d66f66a1c1ff2bab81581b3b0d729f4442be47cf28
+Homepage: https://klevix.klembyte.com
+Description: The Klevix desktop look
+ Colour schemes (dark by default, Spark Orange accent), the Klevix
+ look-and-feel with a centred, floating taskbar, the wallpaper, login and
+ lock screen, Windows-familiar shortcuts, notification and power defaults,
+ and lite mode.
+
+Package: krdp
+Architecture: amd64
+Version: 6.3.5-1+klevix1.0~alpha1+26.12.88
+Priority: optional
+Section: kde
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 1152
+Depends: init-system-helpers (>= 1.52), libc6 (>= 2.34), libfreerdp-server3-3 (>= 3.1~), libfreerdp3-3 (>= 3.1~), libkf6configcore6 (>= 6.10.0~), libkf6configgui6 (>= 6.10.0~), libkf6coreaddons6 (>= 6.10.0~), libkf6crash6 (>= 6.10.0~), libkf6i18n6 (>= 6.10.0~), libkf6kcmutilscore6 (>= 6.10.0~), libkf6kcmutilsquick6 (>= 6.10.0~), libkf6statusnotifieritem6 (>= 6.10.0~), libkpipewirerecord6 (>= 6.3.5), libpam0g (>= 0.99.7.1), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7.0~), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.0~), libqt6waylandclient6 (>= 6.7.0~), libqt6widgets6 (>= 6.7.0~), libstdc++6 (>= 9), libwayland-client0 (>= 1.20.0), libwinpr3-3 (>= 3.0.0), libxkbcommon0 (>= 1.0.0), libpam-runtime, openssl
+Recommends: systemsettings
+Filename: pool/main/k/krdp/krdp_6.3.5-1+klevix1.0~alpha1+26.12.88_amd64.deb
+Size: 422200
+MD5sum: a7973bd4c240a65ae6467d9234ee66b8
+SHA1: b9d862887724cc3c8de57019db726a8b7e0caa09
+SHA256: 123d9d398d482253663805ee2bf5a948a843004754aa3f52d1a219645f8e8123
+SHA512: 7a8ef362e0de03bd3d9116e4b93a97ab3805057c4bcf420b537dd0428fc5db9b0e5a5a9c8b04aa96f70bb9a4a12c700eee0523b153fbc98745070a8b2cc4d973
+Homepage: https://invent.kde.org/plasma/krdp
+Description: KDE's RDP server, with the Klevix sign-in
+ KDE's remote desktop (RDP) server for Plasma and its settings module, as
+ Debian 13 ships it, plus one Klevix change: you sign in with your own user
+ name and password (checked by PAM, inside the TLS connection) instead of a
+ separate NTLM password, so the Windows Remote Desktop client connects.
+
+Package: krdp
+Architecture: amd64
+Version: 6.3.5-1+klevix1.0~alpha1+26.12.93
+Priority: optional
+Section: kde
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 1152
+Depends: init-system-helpers (>= 1.52), libc6 (>= 2.34), libfreerdp-server3-3 (>= 3.1~), libfreerdp3-3 (>= 3.1~), libkf6configcore6 (>= 6.10.0~), libkf6configgui6 (>= 6.10.0~), libkf6coreaddons6 (>= 6.10.0~), libkf6crash6 (>= 6.10.0~), libkf6i18n6 (>= 6.10.0~), libkf6kcmutilscore6 (>= 6.10.0~), libkf6kcmutilsquick6 (>= 6.10.0~), libkf6statusnotifieritem6 (>= 6.10.0~), libkpipewirerecord6 (>= 6.3.5), libpam0g (>= 0.99.7.1), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7.0~), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.0~), libqt6waylandclient6 (>= 6.7.0~), libqt6widgets6 (>= 6.7.0~), libstdc++6 (>= 9), libwayland-client0 (>= 1.20.0), libwinpr3-3 (>= 3.0.0), libxkbcommon0 (>= 1.0.0), libpam-runtime, openssl
+Recommends: systemsettings
+Filename: pool/main/k/krdp/krdp_6.3.5-1+klevix1.0~alpha1+26.12.93_amd64.deb
+Size: 422916
+MD5sum: f2bd9fc6ed7c1ed091abe82934bafcd7
+SHA1: 0be90fddd9130103d278ab97f2d2a4b9bba7ec5a
+SHA256: 2c5f4e2ea593a9c9fbed3b1fc486c526beebcb6276284ec871648d477285a0d5
+SHA512: d82ab27c17b098301d593e13dcb8c49273b934aaef0a6c50c2fb64bb13957230c52e27e27a716c086c22e13915025974f538ce619c33780c0bcd920c2b1021ac
+Homepage: https://invent.kde.org/plasma/krdp
+Description: KDE's RDP server, with the Klevix sign-in
+ KDE's remote desktop (RDP) server for Plasma and its settings module, as
+ Debian 13 ships it, plus one Klevix change: you sign in with your own user
+ name and password (checked by PAM, inside the TLS connection) instead of a
+ separate NTLM password, so the Windows Remote Desktop client connects.
+
+Package: krdp
+Architecture: amd64
+Version: 6.3.5-1+klevix1.0~alpha1+26.12.97
+Priority: optional
+Section: kde
+Maintainer: Klembyte <hello@klembyte.com>
+Installed-Size: 1165
+Depends: init-system-helpers (>= 1.52), libc6 (>= 2.34), libfreerdp-server3-3 (>= 3.1~), libfreerdp3-3 (>= 3.1~), libkf6configcore6 (>= 6.10.0~), libkf6configgui6 (>= 6.10.0~), libkf6coreaddons6 (>= 6.10.0~), libkf6crash6 (>= 6.10.0~), libkf6i18n6 (>= 6.10.0~), libkf6kcmutilscore6 (>= 6.10.0~), libkf6kcmutilsquick6 (>= 6.10.0~), libkf6statusnotifieritem6 (>= 6.10.0~), libkpipewirerecord6 (>= 6.3.5), libpam0g (>= 0.99.7.1), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7.0~), libqt6keychain1 (>= 0.13.2), libqt6network6 (>= 6.7.0~), libqt6waylandclient6 (>= 6.7.0~), libqt6widgets6 (>= 6.7.0~), libstdc++6 (>= 9), libwayland-client0 (>= 1.20.0), libwinpr3-3 (>= 3.0.0), libxkbcommon0 (>= 1.0.0), libpam-runtime, openssl
+Recommends: systemsettings
+Filename: pool/main/k/krdp/krdp_6.3.5-1+klevix1.0~alpha1+26.12.97_amd64.deb
+Size: 430196
+MD5sum: 16ac3af428a52b1725f92e49440e1c73
+SHA1: a37a223a2d5d26feb315557e6d4a5579d3be3471
+SHA256: c19b708c18ab0a554def5db14c1843dceb29a27323a8991a77b4f3251c3622c7
+SHA512: f3ffc348ea626e4fb22e251590046ec0a6919a2b3ec452c2a79fd6845c9536633efceb89fe78b20777ef014b7421770ae71a858c369833c3589a992d8d3bd987
+Homepage: https://invent.kde.org/plasma/krdp
+Description: KDE's RDP server, with the Klevix sign-in
+ KDE's remote desktop (RDP) server for Plasma and its settings module, as
+ Debian 13 ships it, plus one Klevix change: you sign in with your own user
+ name and password (checked by PAM, inside the TLS connection) instead of a
+ separate NTLM password, so the Windows Remote Desktop client connects.
+
+Package: wezterm
+Architecture: amd64
+Version: 20240203-110809-5046fc22
+Priority: optional
+Section: utils
+Maintainer: Wez Furlong <wez@wezfurlong.org>
+Provides: x-terminal-emulator
+Depends: libc6 (>= 2.35), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 4.2), libssl3 (>= 3.0.0), libwayland-client0 (>= 1.11.0), libwayland-egl1 (>= 1.15.0), libx11-6, libx11-xcb1 (>= 2:1.8.4), libxcb-image0 (>= 0.2.1), libxcb-util1 (>= 0.4.0), libxcb1 (>= 1.11.1), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.6.1), zlib1g (>= 1:1.1.4)
+Conflicts: wezterm-nightly
+Filename: pool/main/w/wezterm/wezterm_20240203-110809-5046fc22_amd64.deb
+Size: 30714456
+MD5sum: 5a2c0ab85363d3ff7b983fa5ea913e83
+SHA1: 15397dd12b10045a1162eb9dc0e8e1e2ab33ece2
+SHA256: d3a5c97093fbc0a87e8f9616e44efc4c9503cfc495fd1cfe4ffeff88578d15f8
+SHA512: 59356c177d1f209c849b36e4389c17ccb59b4b5e0aefc8c3db35ea4c5d6f6891dba0196b01138e43966b0395152dc8b95eff4b90a3d4de4a56e04a19ced316a3
+Homepage: https://wezfurlong.org/wezterm/
+Description: Wez's Terminal Emulator.
+ wezterm is a terminal emulator with support for modern features
+ such as fonts with ligatures, hyperlinks, tabs and multiple
+ windows.
+
